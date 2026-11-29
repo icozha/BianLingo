@@ -3571,7 +3571,7 @@ class App {
         const auto original_outgoing = config.at("target");
         const auto original_connections = engine->connections();
         auto incoming_edit = provider_edit("incoming_prompt");
-        require(incoming_edit && SendMessageW(interface_language, CB_GETCOUNT, 0, 0) == 10,
+        require(incoming_edit && SendMessageW(interface_language, CB_GETCOUNT, 0, 0) == LRESULT(ui_languages.size() + 1),
                 "UI language selector or prompt editor missing");
         const auto alternate_choice = original_language == "ja" ? 4 : 3; // Korean / Japanese
         set(incoming_edit, "custom {language} instructions retained during UI changes");
