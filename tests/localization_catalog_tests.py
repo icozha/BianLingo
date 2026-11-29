@@ -25,6 +25,14 @@ class TurkishCatalogTests(unittest.TestCase):
         for source, translated in zip(formats['en'], formats['tr']):
             self.assertEqual(Counter(re.findall(r'\{\w+\}', source)), Counter(re.findall(r'\{\w+\}', translated)))
 
+    def test_preview_keeps_item_links_and_quality_colors(self):
+        for sample in load('chat-preview.json'):
+            with self.subTest(event=sample['event'], original=sample['original']):
+                self.assertTrue(sample['translated_tr'].strip())
+                for pattern in (r'\|Hitem:\d+', r'\|c[0-9a-fA-F]{8}', r'\|h', r'\|r'):
+                    self.assertEqual(Counter(re.findall(pattern, sample['translated'])),
+                                     Counter(re.findall(pattern, sample['translated_tr'])))
+
     def test_model_direction_is_pinned_and_retains_upstream_terms(self):
         models = {m['pair']: m for m in load('ctranslate2-models.json')['models']}
         for pair in ('en-tr', 'tr-en'):
