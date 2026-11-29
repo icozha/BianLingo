@@ -5,7 +5,7 @@
 **Live World of Warcraft chat translation.** Read incoming chat in your language and translate your replies in a compact overlay.
 
 **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md)<br>
-[Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md)
+[Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md)
 
 [Build from source](docs/BUILDING.md) · [Privacy](PRIVACY.md)
 
@@ -46,6 +46,12 @@ Bergamot and CTranslate2 automatic chat routing assumes English input, or Chines
 
 CPU-only English ↔ Simplified Chinese engine benchmarks. CPU shows sustained translation load, not idle usage. Valid responses are not accuracy scores. Capture, OCR, UI and terminology shortcuts are excluded.
 
+### OpenAI / GPT
+
+Choose the **OpenAI** starter under **API & usage**, enter your own [OpenAI API key](https://platform.openai.com/api-keys), save and test. Defaults: `https://api.openai.com/v1`, `gpt-6.1-terra`, OpenAI Responses, automatic Bearer authentication and `{"store":false,"reasoning":{"effort":"none"}}`. The model and advanced options remain editable. The test sends a real request that may incur API usage charges. [Model documentation](https://developers.openai.com/api/docs/models/gpt-6.1-terra).
+
+ChatGPT subscriptions and API billing are separate. This connection uses an API key, not ChatGPT sign-in. [OpenAI billing explanation](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform).
+
 ### API starting configurations
 
 These examples use ordinary saved connections. They do not change the UI language or translation target. DeepSeek Flash supports non-thinking requests; Google lists translation among Gemini 3.5 Flash-Lite’s workloads. Provider documentation: [DeepSeek](https://api-docs.deepseek.com/), [Gemini model](https://aistudio.google.com/docs/models/gemini-3.5-flash-lite) and [Gemini translation/pricing](https://aistudio.google.com/docs/pricing#gemini-3.5-flash-lite).
@@ -78,7 +84,7 @@ The app does not read game memory, inject code, or send chat automatically. OCR 
 - World of Warcraft with the BianLingo addon, in windowed or borderless-windowed mode.
 - A local language model, or an API connection you provide. The full Windows package includes Bergamot English ↔ Simplified Chinese models; other available language pairs can be prepared separately.
 
-The interface supports English, Simplified Chinese, Japanese, Korean, French, German, Spanish, Brazilian Portuguese and Russian. Select **Interface language** in **Chat appearance**, then save to apply immediately; **Follow system** is the default, with English fallback for unsupported locales. Chinese locales use the Simplified Chinese UI. Interface language, README language and translation targets are independent; model language coverage depends on the engine and model. Errors and status notifications use Chinese in the Chinese interface and English in every other interface language.
+The interface supports English, Simplified Chinese, Japanese, Korean, French, German, Spanish, Brazilian Portuguese, Russian and Turkish. Select **Interface language** in **Chat appearance**, then save to apply immediately; **Follow system** is the default, with English fallback for unsupported locales. Chinese locales use the Simplified Chinese UI. Interface language, README language and translation targets are independent; model language coverage depends on the engine and model. Errors and status notifications use Turkish in the Turkish interface, Chinese in the Chinese interface and English otherwise. The addon can use Turkish independently with `/bl language tr`, followed by `/reload`. See the [Turkish guide](README.tr.md).
 
 The addon declares support for Classic Era and compatible Classic/Retail clients. Chat availability depends on the client and scene. HDR capture, mixed-DPI displays, and game-client combinations need environment-specific testing.
 

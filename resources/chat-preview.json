@@ -6,7 +6,8 @@
     "race": "人类",
     "english_race": "Human",
     "original": "hey everyone",
-    "translated": "大家好，欢迎来到艾泽拉斯！"
+    "translated": "大家好，欢迎来到艾泽拉斯！",
+    "translated_tr": "Herkese merhaba!"
   },
   {
     "event": "CHAT_MSG_YELL",
@@ -15,7 +16,8 @@
     "race": "暗夜精灵",
     "english_race": "NightElf",
     "original": "inc patrol!",
-    "translated": "巡逻怪过来了！"
+    "translated": "巡逻怪过来了！",
+    "translated_tr": "Devriye geliyor!"
   },
   {
     "event": "CHAT_MSG_PARTY",
@@ -24,7 +26,8 @@
     "race": "矮人",
     "english_race": "Dwarf",
     "original": "oom, drinking",
-    "translated": "没蓝了，喝水回蓝中，稍等一下。"
+    "translated": "没蓝了，喝水回蓝中，稍等一下。",
+    "translated_tr": "Manam bitti, su içiyorum."
   },
   {
     "event": "CHAT_MSG_PARTY_LEADER",
@@ -33,7 +36,8 @@
     "race": "人类",
     "english_race": "Human",
     "original": "ready? lets go",
-    "translated": "准备好了吗？我们出发吧。"
+    "translated": "准备好了吗？我们出发吧。",
+    "translated_tr": "Hazır mısınız? Hadi gidelim."
   },
   {
     "event": "CHAT_MSG_RAID",
@@ -42,7 +46,8 @@
     "race": "侏儒",
     "english_race": "Gnome",
     "original": "sheep marked target pls",
-    "translated": "请控制标记的目标，其他人先不要打。"
+    "translated": "请控制标记的目标，其他人先不要打。",
+    "translated_tr": "İşaretli hedefi koyuna çevir lütfen."
   },
   {
     "event": "CHAT_MSG_RAID_WARNING",
@@ -51,7 +56,8 @@
     "race": "暗夜精灵",
     "english_race": "NightElf",
     "original": "spread out!",
-    "translated": "注意躲开地面技能，保持分散！"
+    "translated": "注意躲开地面技能，保持分散！",
+    "translated_tr": "Dağılın!"
   },
   {
     "event": "CHAT_MSG_GUILD",
@@ -60,7 +66,8 @@
     "race": "亡灵",
     "english_race": "Scourge",
     "original": "anyone need a summon?",
-    "translated": "有人需要拉人吗？我已经在副本门口了。"
+    "translated": "有人需要拉人吗？我已经在副本门口了。",
+    "translated_tr": "Çağrılmak isteyen var mı?"
   },
   {
     "event": "CHAT_MSG_OFFICER",
@@ -69,7 +76,8 @@
     "race": "兽人",
     "english_race": "Orc",
     "original": "raid starts at 8",
-    "translated": "今晚八点集合，请提前准备药水。"
+    "translated": "今晚八点集合，请提前准备药水。",
+    "translated_tr": "Baskın saat 8'de başlıyor."
   },
   {
     "event": "CHAT_MSG_WHISPER",
@@ -78,7 +86,8 @@
     "race": "人类",
     "english_race": "Human",
     "original": "got room for one more?",
-    "translated": "你们还有一个位置吗？我可以马上过来。"
+    "translated": "你们还有一个位置吗？我可以马上过来。",
+    "translated_tr": "Bir kişilik daha yer var mı?"
   },
   {
     "event": "CHAT_MSG_WHISPER_INFORM",
@@ -87,7 +96,8 @@
     "race": "人类",
     "english_race": "Human",
     "original": "sure, omw",
-    "translated": "有位置，我正在路上。"
+    "translated": "有位置，我正在路上。",
+    "translated_tr": "Tabii, yoldayım."
   },
   {
     "event": "CHAT_MSG_CHANNEL",
@@ -96,7 +106,8 @@
     "race": "侏儒",
     "english_race": "Gnome",
     "original": "WTS bags, pst",
-    "translated": "出售背包，有需要请私聊，支持自带材料。"
+    "translated": "出售背包，有需要请私聊，支持自带材料。",
+    "translated_tr": "Çanta satılır, özelden yazın."
   },
   {
     "event": "CHAT_MSG_INSTANCE_CHAT",
@@ -105,7 +116,8 @@
     "race": "人类",
     "english_race": "Human",
     "original": "lf healer then gtg",
-    "translated": "再来一个治疗就可以出发了。"
+    "translated": "再来一个治疗就可以出发了。",
+    "translated_tr": "Bir şifacı arıyoruz, sonra hazırız."
   },
   {
     "event": "CHAT_MSG_PARTY",
@@ -114,7 +126,8 @@
     "race": "暗夜精灵",
     "english_race": "NightElf",
     "original": "free food at the inn",
-    "translated": "旅店免费领取 |cffffffff|Hitem:2685|h[啤酒烤猪排]|h|r x10，吃完一起出发。"
+    "translated": "旅店免费领取 |cffffffff|Hitem:2685|h[啤酒烤猪排]|h|r x10，吃完一起出发。",
+    "translated_tr": "Handa ücretsiz yemek var."
   },
   {
     "event": "CHAT_MSG_GUILD",
@@ -123,7 +136,8 @@
     "race": "人类",
     "english_race": "Human",
     "original": "check out these items",
-    "translated": "品质颜色：|cff9d9d9d|Hitem:7073|h[灰色物品]|h|r |cff1eff00|Hitem:15210|h[绿色装备]|h|r |cff0070dd|Hitem:5191|h[蓝色武器]|h|r |cffa335ee|Hitem:18832|h[紫色装备]|h|r |cffff8000|Hitem:19019|h[传说武器]|h|r，链接后恢复频道颜色。"
+    "translated": "品质颜色：|cff9d9d9d|Hitem:7073|h[灰色物品]|h|r |cff1eff00|Hitem:15210|h[绿色装备]|h|r |cff0070dd|Hitem:5191|h[蓝色武器]|h|r |cffa335ee|Hitem:18832|h[紫色装备]|h|r |cffff8000|Hitem:19019|h[传说武器]|h|r，链接后恢复频道颜色。",
+    "translated_tr": "Şu eşyalara bakın."
   },
   {
     "event": "CHAT_MSG_PARTY",
@@ -132,7 +146,8 @@
     "race": "矮人",
     "english_race": "Dwarf",
     "original": "please wait for mana before the next pull, and avoid the patrol near the bridge",
-    "translated": "这是一条用于检查自动换行的长消息：开怪前请等待治疗回蓝，坦克把怪拉到桥边，远程注意不要引到旁边的巡逻怪。This part checks mixed English and 中文, DPS / tank / healer, 12345，标点与多行排版。"
+    "translated": "这是一条用于检查自动换行的长消息：开怪前请等待治疗回蓝，坦克把怪拉到桥边，远程注意不要引到旁边的巡逻怪。This part checks mixed English and 中文, DPS / tank / healer, 12345，标点与多行排版。",
+    "translated_tr": "Sonraki çekişten önce mana için bekleyin ve köprünün yanındaki devriyeden uzak durun."
   },
   {
     "event": "CHAT_MSG_RAID",
@@ -141,6 +156,7 @@
     "race": "暗夜精灵",
     "english_race": "NightElf",
     "original": "this is a replay preview",
-    "translated": "这是手动补发消息的显示示例。"
+    "translated": "这是手动补发消息的显示示例。",
+    "translated_tr": "Bu bir yeniden gönderim önizlemesidir."
   }
 ]

@@ -1,10 +1,18 @@
 # Translation connections
 
-The **API & usage** list contains editable connections. DeepSeek and Gemini are provided as starting configurations; they do not restrict which providers you can use. Up to 32 API connections are supported, without a domain or model allowlist.
+The **API & usage** list contains editable connections. DeepSeek, Gemini and OpenAI are provided as starting configurations; they do not restrict which providers you can use. Up to 32 API connections are supported, without a domain or model allowlist.
 
 Choose **Gemini**, enter your own Google AI Studio API key, then save and test. Its defaults are `https://generativelanguage.googleapis.com/v1beta/openai`, model `gemini-3.5-flash-lite`, OpenAI Chat Completions and automatic Bearer authentication, matching Google's [OpenAI-compatible endpoint](https://aistudio.google.com/docs/openai). Extra parameters and headers are empty; balance lookup is disabled. The address and model remain editable.
 
 The Gemini starter is added once to existing configurations that have no official Google Gemini connection and have space in the list. Existing keys, custom settings and the active connection are preserved. Save settings to persist it; a saved deletion is respected on later starts.
+
+## OpenAI starter
+
+Choose **OpenAI**, enter your own API key, save and test. It uses `https://api.openai.com/v1`, model `gpt-6.1-terra`, the Responses format (`/responses`) and automatic Bearer authentication. Extra parameters are `{"store":false,"reasoning":{"effort":"none"}}`; headers are empty and balance lookup is disabled. The model and parameters remain editable. If changing to a model with different parameter support, update the advanced options too. See the [official model documentation](https://developers.openai.com/api/docs/models/gpt-6.1-terra).
+
+The OpenAI starter is added once when upgrading preset version 0 or 1. It preserves existing keys, custom official OpenAI connections and the active connection. Upgrading from version 1 does not restore a previously deleted Gemini starter. Saving records preset version 2; a saved OpenAI deletion is respected. A full connection list is left unchanged. No key is inherited from another service and no request is sent until the saved connection is used.
+
+ChatGPT and API billing are separate. The starter requires an [OpenAI API key](https://platform.openai.com/api-keys); it does not use a ChatGPT subscription or browser session. Test requests can incur charges. [Billing explanation](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform).
 
 ## Simple setup
 
@@ -77,7 +85,7 @@ Protocol references: [OpenAI Chat Completions](https://developers.openai.com/api
 
 ## Prompts and language selection
 
-API connections and Ollama share the incoming prompt and separate short/standard outgoing prompts. Translation targets are independent of the interface language. `{language}` expands to the selected target; incoming custom prompts without it remain supported by a final target-language instruction. Built-in presets follow the nine supported interface languages, with English fallback for unsupported system locales.
+API connections and Ollama share the incoming prompt and separate short/standard outgoing prompts. Translation targets are independent of the interface language. `{language}` expands to the selected target; incoming custom prompts without it remain supported by a final target-language instruction. Built-in presets follow the ten supported interface languages, with English fallback for unsupported system locales.
 
 Short English output permits familiar player abbreviations and casual lowercase prose while preserving player-name case. Other languages follow their own writing conventions, including required German noun capitalization. Standard output keeps ordinary spelling, capitalization and punctuation. Matching terminology is a context reference expressed in the target language, not an instruction to copy the reference language. At most 12 distinct references / 2 KiB are appended per request; the entire dictionary is not sent.
 

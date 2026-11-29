@@ -79,7 +79,7 @@ class ComplianceTests(unittest.TestCase):
     def test_original_conflicts_recorded(self):
         data=json.loads((self.root/'resources/ctranslate2-models.json').read_text())
         conflicts={m['pair'] for m in data['models'] if m['license']=='CC-BY-4.0'}
-        self.assertEqual(conflicts,{'en-de','ru-en','zh-en'})
+        self.assertEqual(conflicts,{'en-de','ru-en','zh-en','en-tr'})
         validate_sources(self.root)
     def test_unknown_license_rejected(self):
         self.edit('ctranslate2-models.json',lambda x:x['models'][0].update(license='unverified'))

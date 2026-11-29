@@ -546,7 +546,9 @@ int main() {
                     normalized_ui_language("es-ES") == "es" &&
                     normalized_ui_language("zh-CN") == "zh" &&
                     normalized_ui_language("ja-JP") == "ja" && normalized_ui_language("ko-KR") == "ko" &&
-                    normalized_ui_language("pt-PT") == "pt-BR" && normalized_ui_language("ru-RU") == "ru",
+                    normalized_ui_language("pt-PT") == "pt-BR" && normalized_ui_language("ru-RU") == "ru" &&
+                    normalized_ui_language("tr-TR") == "tr" && normalized_ui_language("TR_tr") == "tr" &&
+                    normalized_ui_language("tr") == "tr" && normalized_ui_language("troll") == "en",
                 "UI language normalization failed");
         const auto catalog = bundled_json("ui-locales.json");
         for (auto entry = catalog.begin(); entry != catalog.end(); ++entry) {
@@ -574,6 +576,13 @@ int main() {
                 "Local model routing failed");
         require(local_translation_pair_for_language("fr", false, "Bonjour", "German") == "fr-de",
                 "Requested pivot direction was lost before catalogue planning");
+        require(local_translation_pair_for_language("tr", true, "Hello", "") == "en-tr" &&
+                    local_translation_pair_for_language("tr", false, "Merhaba", "English") == "tr-en" &&
+                    local_translation_pair_for_language("en", false, "Hello", "Turkish") == "en-tr",
+                "Turkish incoming/outgoing model routing failed");
+        require(std::any_of(output_languages.begin(), output_languages.end(), [](const auto &language) {
+                    return language.second == "Turkish";
+                }), "Turkish output language is not selectable");
         require(supported_target_language("ja") && supported_target_language("zh-Hant") &&
                     !supported_target_language("xx") && target_language_name("pt-PT") == "Portuguese (Portugal)",
                 "Chat target catalogue invalid");

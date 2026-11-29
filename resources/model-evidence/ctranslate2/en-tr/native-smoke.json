@@ -1,0 +1,56 @@
+{
+  "runtime": "upstream v0.2.12 native BLCT3 worker",
+  "worker_sha256": "8c5a02ef74772efda41948b5e1c0ae657f3940cb37bf684cf5755dc6b6a4017d",
+  "source_checkout": "Turkish branch; unchanged native worker source",
+  "inputs": [
+    {
+      "pair": "en-tr",
+      "input": "Hello, friend.",
+      "status": 0,
+      "output": "Merhaba, dostum."
+    },
+    {
+      "pair": "tr-en",
+      "input": "Merhaba arkadaşım.",
+      "status": 0,
+      "output": "Hello, my friend."
+    },
+    {
+      "pair": "en-tr",
+      "input": "We need a healer. Meet at [[BLG_LINK_1]].",
+      "status": 0,
+      "output": "Bir şifacıya ihtiyacımız var. [[BLG_LINK_1]]."
+    },
+    {
+      "pair": "tr-en",
+      "input": "İyi günler. Şifacı arıyoruz. [[BLG_LINK_1]]",
+      "status": 0,
+      "output": "We're looking for a healer. [[BLG_LINK_1]]"
+    },
+    {
+      "pair": "en-tr",
+      "input": "  [[BLG_LINK_22]]\t",
+      "status": 0,
+      "output": "  [[BLG_LINK_22]]\t"
+    },
+    {
+      "pair": "tr-en",
+      "input": "[[BLG_LINK_2]]",
+      "status": 0,
+      "output": "[[BLG_LINK_2]]"
+    },
+    {
+      "pair": "en-tr",
+      "input": "Can you invite Alice?",
+      "status": 0,
+      "output": "Alice'i davet edebilir misin?"
+    },
+    {
+      "pair": "tr-en",
+      "input": "Alice beni davet edebilir misin?",
+      "status": 0,
+      "output": "Alice, can you invite me?"
+    }
+  ],
+  "scope": "Functional smoke, not a translation-quality benchmark or live-game validation"
+}

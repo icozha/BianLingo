@@ -3,7 +3,7 @@
 # BianLingo
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md)<br>
-**Français** · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md)
+**Français** · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md)
 
 **Traduction en temps réel du chat de World of Warcraft.** Lisez les messages dans la langue choisie et traduisez vos réponses dans une fenêtre superposée compacte.
 

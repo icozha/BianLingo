@@ -730,6 +730,31 @@ def notification_languages():
         assert sample.g.BLGText(b'Invalid sync code format') == expected
         ok, error = sample.g.pcall(sample.g.BLGBlocklist.ImportCode, sample.g.BianLingoDB, b'broken')
         assert not ok and expected in error, 'Addon errors ignored the UI locale'
+    # Forever does not need a Turkish game locale: the saved addon choice wins.
+    sample = boot(locale='enUS', interface=16001, home_realm='Frostfuse')
+    sample.command('language tr')
+    assert sample.g.BianLingoDB[b'uiLanguage'] == b'tr'
+    assert sample.g.BLGText(b'Save') == 'Kaydet'.encode()
+    assert sample.g.BLGText(b'Invalid sync code format') == 'Eşitleme kodu biçimi geçersiz'.encode()
+    ok, error = sample.g.pcall(sample.g.BLGBlocklist.ImportCode, sample.g.BianLingoDB, b'broken')
+    assert not ok and 'Eşitleme kodu biçimi geçersiz'.encode() in error
+    text = 'İyi günler, şifacı arıyoruz. Çığlık, öfke, ıslak, ÜĞİŞÖÇ ığüşöç'
+    author = 'Fizzleton Frostfuse'
+    sample.chat(text, author=author)
+    sample.drain()
+    payload = b''.join(p['body'] for p in sample.packets if p['event'] == 1)
+    assert text.encode() in payload and author.encode() in payload, 'Turkish transport changed text or Forever identity'
+    saved = dict(sample.g.BianLingoDB)
+    restarted = boot(saved, locale='zhCN', interface=16001)
+    assert restarted.g.BLGText(b'Save') == 'Kaydet'.encode()
+    restarted.command('language invalid')
+    assert restarted.g.BianLingoDB[b'uiLanguage'] == b'tr'
+    restarted.command('language en')
+    assert restarted.g.BLGText(b'Save') == b'Save'
+    restarted.command('language system')
+    assert restarted.g.BLGText(b'Save') == '保存'.encode()
+    # Future trTR clients can select Turkish automatically too.
+    assert boot(locale='trTR').g.BLGText(b'Save') == 'Kaydet'.encode()
 
 if __name__=='__main__':
     forever_blocklist_names()

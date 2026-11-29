@@ -19,7 +19,7 @@ std::string normalized_ui_language(std::string_view tag) {
     auto value = lower_ascii(std::string(tag));
     if (value.starts_with("zh")) return "zh";
     if (value == "pt" || value.starts_with("pt-") || value.starts_with("pt_")) return "pt-BR";
-    for (auto code : {"en", "fr", "de", "es", "ja", "ko", "ru"})
+    for (auto code : {"en", "fr", "de", "es", "ja", "ko", "ru", "tr"})
         if (value == code || value.starts_with(std::string(code) + "-") ||
             value.starts_with(std::string(code) + "_")) return code;
     return "en";
@@ -58,7 +58,8 @@ std::string source_key(std::string_view source) {
 struct NotificationPattern {
     std::vector<std::string> literals;
     std::vector<unsigned> slots;
-    explicit NotificationPattern(const std::string &value) {
+    bool version_arguments;
+    explicit NotificationPattern(const std::string &value, bool versions = false) : version_arguments(versions) {
         size_t offset = 0;
         while (offset < value.size()) {
             auto next = value.find('{', offset);
@@ -75,10 +76,16 @@ struct NotificationPattern {
         size_t offset = literals.front().size();
         for (size_t i = 0; i < slots.size(); ++i) {
             const auto &next = literals[i + 1];
-            const auto end = next.empty() ? value.size() : value.find(next, offset);
-            if (end == value.npos || end == offset) return false;
+            const auto end = next.empty() ? value.size() :
+                i + 1 == slots.size() && value.ends_with(next) ? value.size() - next.size() : value.find(next, offset);
+            if (end == value.npos || end <= offset) return false;
             const auto argument = value.substr(offset, end - offset);
-            if (!std::all_of(argument.begin(), argument.end(), [](char c) { return c >= '0' && c <= '9'; })) return false;
+            if (version_arguments) {
+                if (argument.size() > 17 || std::count(argument.begin(), argument.end(), '.') != 2 ||
+                    argument.front() == '.' || argument.back() == '.' || argument.find("..") != argument.npos ||
+                    !std::all_of(argument.begin(), argument.end(), [](char c) { return (c >= '0' && c <= '9') || c == '.'; }))
+                    return false;
+            } else if (!std::all_of(argument.begin(), argument.end(), [](char c) { return c >= '0' && c <= '9'; })) return false;
             arguments[slots[i]] = argument; offset = end + next.size();
         }
         return offset == value.size();
@@ -89,22 +96,50 @@ struct NotificationPattern {
         return result;
     }
 };
-struct NotificationEntry { std::string english, chinese; };
+struct NotificationEntry {
+    std::string english;
+    std::map<std::string, std::string, std::less<>> translations;
+    const std::string &text(std::string_view language) const {
+        auto found = translations.find(language);
+        return found == translations.end() ? english : found->second;
+    }
+};
+struct NotificationFormat {
+    std::map<std::string, NotificationPattern, std::less<>> patterns;
+    explicit NotificationFormat(const NotificationEntry &entry, bool versions) {
+        patterns.emplace("en", NotificationPattern(entry.english, versions));
+        for (const auto &[language, text] : entry.translations)
+            patterns.emplace(language, NotificationPattern(text, versions));
+    }
+    std::optional<std::string> translate(std::string_view source, std::string_view language) const {
+        for (const auto &[code, pattern] : patterns) {
+            std::array<std::string_view, 10> arguments{};
+            if (pattern.match(source, arguments)) {
+                auto output = patterns.find(language);
+                return (output == patterns.end() ? patterns.at("en") : output->second).render(arguments);
+            }
+        }
+        return std::nullopt;
+    }
+};
 struct NotificationIndex {
     std::unordered_map<std::string, NotificationEntry> exact;
     std::array<std::vector<std::pair<std::string, NotificationEntry>>, 256> prefixes;
-    std::vector<std::pair<NotificationPattern, NotificationPattern>> formats;
+    std::vector<NotificationFormat> formats;
     NotificationIndex() {
         const auto catalog = bundled_json("message-locales.json");
         for (auto entry = catalog.begin(); entry != catalog.end(); ++entry) {
-            NotificationEntry value{entry.key(), entry.value().at("zh")};
-            if (entry.value().value("format", false)) formats.emplace_back(NotificationPattern(value.english), NotificationPattern(value.chinese));
+            NotificationEntry value{entry.key(), {}};
+            for (auto field = entry.value().begin(); field != entry.value().end(); ++field)
+                if (field.value().is_string()) value.translations.emplace(field.key(), field.value().get<std::string>());
+            if (entry.value().value("format", false)) formats.emplace_back(value, entry.value().value("version_arguments", false));
             auto add = [&](const std::string &key) {
                 exact.emplace(key, value);
                 if (key.size() >= 8 && (key.ends_with(" ") || key.ends_with(":") || key.ends_with("：") || key.ends_with("=")))
                     prefixes[static_cast<unsigned char>(key.front())].emplace_back(key, value);
             };
-            add(entry.key()); add(value.chinese);
+            add(entry.key());
+            for (const auto &[language, text] : value.translations) add(text);
             for (const auto &alias : entry.value().value("aliases", Json::array())) add(alias.get<std::string>());
         }
         for (auto &bucket : prefixes)
@@ -114,19 +149,16 @@ struct NotificationIndex {
 const NotificationIndex &notification_index() { static const NotificationIndex value; return value; }
 std::optional<std::string> translated_notification(std::string_view source, std::string_view language) {
     const auto &index = notification_index();
-    const bool chinese = normalized_ui_language(language) == "zh";
+    const auto locale = normalized_ui_language(language);
     if (auto found = index.exact.find(std::string(source)); found != index.exact.end())
-        return chinese ? found->second.chinese : found->second.english;
+        return found->second.text(locale);
     if (source.size() <= 4096)
-        for (const auto &[english, localized] : index.formats) {
-            std::array<std::string_view, 10> arguments{};
-            if (english.match(source, arguments) || localized.match(source, arguments))
-                return (chinese ? localized : english).render(arguments);
-        }
+        for (const auto &format : index.formats)
+            if (auto translated = format.translate(source, locale)) return translated;
     if (!source.empty())
         for (const auto &[prefix, value] : index.prefixes[static_cast<unsigned char>(source.front())])
             if (source.starts_with(prefix))
-                return (chinese ? value.chinese : value.english) + std::string(source.substr(prefix.size()));
+                return value.text(locale) + std::string(source.substr(prefix.size()));
     return std::nullopt;
 }
 }
@@ -144,7 +176,10 @@ std::string notification_text_for_language(std::string_view source, std::string_
             const auto key = source_key(line);
             const auto entry = ui_dictionary().find(key);
             if (entry == ui_dictionary().end()) result += line;
-            else result += entry->value(normalized_ui_language(language) == "zh" ? "zh" : "en", key);
+            else {
+                const auto locale = normalized_ui_language(language);
+                result += entry->value(locale == "zh" || locale == "tr" ? locale : "en", key);
+            }
         }
         if (end == source.npos) break;
         result += '\n'; offset = end + 1;
@@ -154,7 +189,7 @@ std::string notification_text_for_language(std::string_view source, std::string_
 std::string notification_text(std::string_view source) { return notification_text_for_language(source, ui_language()); }
 std::string ui_text_for_language(std::string_view source, std::string_view language) {
     if (auto found = notification_index().exact.find(std::string(source)); found != notification_index().exact.end())
-        return normalized_ui_language(language) == "zh" ? found->second.chinese : found->second.english;
+        return found->second.text(normalized_ui_language(language));
     const auto key = source_key(source);
     const auto &dictionary = ui_dictionary();
     auto entry = dictionary.find(key);
@@ -162,7 +197,7 @@ std::string ui_text_for_language(std::string_view source, std::string_view langu
         if (auto message = translated_notification(source, language)) return *message;
         return key;
     }
-    auto translated = entry->find(language);
+    auto translated = entry->find(normalized_ui_language(language));
     if (translated != entry->end() && translated->is_string() && !translated->get_ref<const std::string &>().empty())
         return translated->get<std::string>();
     auto english = entry->find("en");
@@ -239,6 +274,7 @@ std::string local_translation_pair_for_language(std::string_view language, bool 
     else if (target == "Russian") destination = "ru";
     else if (target == "Brazilian Portuguese") destination = "pt";
     else if (target == "Italian") destination = "it";
+    else if (target == "Turkish") destination = "tr";
     if (destination.empty()) throw std::runtime_error("No local model for the selected output language");
     const auto source = language == "zh" ? std::string("zh-Hans") :
                         language == "zh-Hans" || language == "zh-Hant" ? std::string(language) :

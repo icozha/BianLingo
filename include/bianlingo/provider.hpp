@@ -23,7 +23,8 @@ struct ProviderResult {
 void validate_http_headers(const std::map<std::string, std::string> &headers);
 Json new_connection(std::string id = {});
 Json new_gemini_connection(std::string id = {});
-Json add_default_api_connections(Json profiles);
+Json new_openai_connection(std::string id = {});
+Json add_default_api_connections(Json profiles, int previous_version = 0);
 Json new_local_ollama_connection(std::string id = {});
 Json fixed_local_connections(Json profiles, std::string &active);
 Json new_local_bergamot_connection(std::string id = {});

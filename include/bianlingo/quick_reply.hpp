@@ -2,7 +2,7 @@
 #include "bianlingo/core.hpp"
 
 namespace bl {
-inline constexpr std::array<std::pair<std::string_view, std::string_view>, 10> output_languages = {
+inline constexpr std::array<std::pair<std::string_view, std::string_view>, 11> output_languages = {
     {{"English", "English"},
      {"Korean", "Korean"},
      {"Russian", "Russian"},
@@ -12,7 +12,8 @@ inline constexpr std::array<std::pair<std::string_view, std::string_view>, 10> o
      {"Brazilian Portuguese", "Brazilian Portuguese"},
      {"Japanese", "Japanese"},
      {"Italian", "Italian"},
-     {"Chinese", "Chinese"}}};
+     {"Chinese", "Chinese"},
+     {"Turkish", "Turkish"}}};
 
 // Clipboard confirmation is a separate step: a translation result alone must never
 // tell the user it was copied. UI status/capture notices do not enter this state.

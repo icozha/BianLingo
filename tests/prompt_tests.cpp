@@ -54,7 +54,7 @@ int main() {
         const auto input = protect_chat_links("LFM |cffa335ee|Hitem:123|h[épée 你好]|h|r, Alice? dont pull");
         const auto matches = glossary.matches("LFM tank");
         const char *targets[] = {"en-US", "en-GB", "es", "pt-BR", "pt-PT", "fr", "de", "it", "ru", "uk", "pl", "nl", "sv", "da", "nb", "fi", "cs", "tr", "el", "hu", "ro", "zh-Hans", "zh-Hant", "ja", "ko", "ar"};
-        for (auto lang : {"zh", "en", "fr", "de", "es", "ja", "ko", "pt-BR", "ru"}) {
+        for (auto lang : {"zh", "en", "fr", "de", "es", "ja", "ko", "pt-BR", "ru", "tr"}) {
             locale(lang);
             auto settings = default_settings();
             require(settings["outbound_template"] != settings["outbound_default_template"],
@@ -135,7 +135,7 @@ int main() {
         const auto bounded = translation_prompt(settings, true, "short", "", {}, many, Json::object());
         require(occurrences(bounded, " = ") <= 12 && bounded.size() < 6500,
                 "Dictionary references cause unbounded prompt growth");
-        std::cout << "PASS prompts: 9 UI locales, 26 targets, 5 LLM formats, styles, upgrades, links and dictionary routing\n";
+        std::cout << "PASS prompts: 10 UI locales, 26 targets, 5 LLM formats, styles, upgrades, links and dictionary routing\n";
         return 0;
     } catch (const std::exception &e) { std::cerr << e.what() << '\n'; return 1; }
 }

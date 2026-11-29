@@ -5,7 +5,7 @@
 **魔兽世界实时聊天翻译工具。** 用熟悉的语言阅读聊天，在简洁浮窗中翻译回复。
 
 [English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md)<br>
-[Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md)
+[Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md)
 
 [源码构建](docs/BUILDING.md) · [隐私说明](PRIVACY.md)
 

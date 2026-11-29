@@ -34,5 +34,9 @@
   "zh": [
     "累计 {total} Tokens  ·  {requests} 次请求",
     "输入 {input}（含缓存 {cached}）  ·  输出 {output}"
+  ],
+  "tr": [
+    "Toplam {total} token · {requests} istek",
+    "Girdi {input} (önbellek {cached}) · Çıktı {output}"
   ]
 }

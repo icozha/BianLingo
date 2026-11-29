@@ -1,5 +1,6 @@
 #include "bianlingo/chat_preview.hpp"
 #include "bianlingo/bundle.hpp"
+#include "bianlingo/localization.hpp"
 #include <iterator>
 
 namespace bl {
@@ -22,7 +23,7 @@ std::deque<DisplayMessage> chat_preview_messages(uint32_t now) {
         m.english_race = example.at("english_race").get<std::string>();
         m.sex = m.seq % 2 ? 2 : 3;
         m.text = example.at("original").get<std::string>();
-        display.translation = example.at("translated").get<std::string>();
+        display.translation = example.value("translated_" + ui_language(), example.at("translated").get<std::string>());
         display.source = "Local test preview";
         if (m.event == "CHAT_MSG_CHANNEL") {
             m.channel_number = 2;

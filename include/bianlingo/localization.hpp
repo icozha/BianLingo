@@ -5,10 +5,10 @@
 
 namespace bl {
 struct UiLanguage { std::string_view code, native_name; };
-inline constexpr std::array<UiLanguage, 9> ui_languages{{
+inline constexpr std::array<UiLanguage, 10> ui_languages{{
     {"en", "English"}, {"zh", "简体中文"}, {"ja", "日本語"}, {"ko", "한국어"},
     {"fr", "Français"}, {"de", "Deutsch"}, {"es", "Español"},
-    {"pt-BR", "Português (Brasil)"}, {"ru", "Русский"}}};
+    {"pt-BR", "Português (Brasil)"}, {"ru", "Русский"}, {"tr", "Türkçe"}}};
 // UI locales are independent of translation model availability.
 std::string normalized_ui_language(std::string_view tag);
 bool supported_ui_language(std::string_view choice);

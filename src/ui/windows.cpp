@@ -6579,11 +6579,13 @@ LRESULT CALLBACK procedure(HWND h, UINT message, WPARAM w, LPARAM l) {
             case id_notices:
                 app->show_notices();
                 break;
-            case id_privacy:
+            case id_privacy: {
                 app->show_notices();
-                set(app->notices_text, bundled_json("usage-notice.json").at(ui_language() == "zh" ? "privacy_zh" : "privacy_en").get<std::string>());
+                const auto notices = bundled_json("usage-notice.json");
+                set(app->notices_text, notices.value("privacy_" + ui_language(), notices.at("privacy_en").get<std::string>()));
                 app->style_notices();
                 break;
+            }
             case id_logs_clear:
                 if (MessageBoxW(app->settings, wide(ui_text("Delete all chat logs? This cannot be undone.")).c_str(),
                                 wide(ui_text("Delete saved chat logs")).c_str(), MB_YESNO | MB_ICONWARNING) == IDYES)

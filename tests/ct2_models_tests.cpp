@@ -39,6 +39,8 @@ int main(int argc, char **argv) {
         write_json(root/"native-build.json",{{"binary_sha256",sha256("x")},{"source_lock_sha256",runtime["source_lock_sha256"]},{"protocol","BLCT3"}});
         atomic_write(root/"engine-LICENSES.txt",Bytes{'x'});
         CTranslate2Models store(root,cache,models,runtime,probe);
+        check(store.route("en","tr")==std::vector<std::string>{"en-tr"} &&
+              store.route("tr","en")==std::vector<std::string>{"tr-en"}, "Turkish direct model routing failed");
         check(store.route("zh-Hans","fr")==std::vector<std::string>{"zh-Hans-en","en-fr"}, "Pivot routing failed");
         rejects([&]{store.route("en","zh-Hant");}); rejects([&]{store.prepare_pair("en-fr");});
         int fetches=0; ModelProgress last;

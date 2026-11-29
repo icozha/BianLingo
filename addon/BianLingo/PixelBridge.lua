@@ -1236,6 +1236,13 @@ SlashCmdList.BIANLINGO = function(input)
         SetEnabled(false)
     elseif command == "on" then
         SetEnabled(true)
+    elseif command == "language" then
+        if argument == "system" or argument == "en" or argument == "zh" or argument == "tr" then
+            Config().uiLanguage = argument
+            Say(BLGText("Interface language saved. Run /reload to refresh addon windows."))
+        else
+            Say(BLGText("Addon language: /bl language system|en|zh|tr"))
+        end
     elseif command == "minimap" then
         if argument == "off" then Config().showReplayButton = false
         else Config().showReplayButton = true end

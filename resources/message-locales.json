@@ -1,1613 +1,2163 @@
 {
   "Invalid balance amount": {
-    "zh": "余额金额格式无效"
+    "zh": "余额金额格式无效",
+    "tr": "Bakiye tutarı geçersiz"
   },
   "The service returned no valid account balance": {
-    "zh": "服务未返回有效的账户余额信息"
+    "zh": "服务未返回有效的账户余额信息",
+    "tr": "Hizmet geçerli hesap bakiyesi döndürmedi"
   },
   "Invalid balance currency": {
-    "zh": "余额币种格式无效"
+    "zh": "余额币种格式无效",
+    "tr": "Bakiye para birimi geçersiz"
   },
   "Invalid player name": {
-    "zh": "玩家名字格式无效"
+    "zh": "玩家名字格式无效",
+    "tr": "Oyuncu adı geçersiz"
   },
   "Realm name cannot be empty": {
-    "zh": "服务器名不能为空"
+    "zh": "服务器名不能为空",
+    "tr": "Sunucu adı boş olamaz"
   },
   "Invalid blocklist format": {
-    "zh": "屏蔽名单格式无效"
+    "zh": "屏蔽名单格式无效",
+    "tr": "Engel listesi biçimi geçersiz"
   },
   "Invalid blocklist record": {
-    "zh": "屏蔽名单记录无效"
+    "zh": "屏蔽名单记录无效",
+    "tr": "Engel listesi kaydı geçersiz"
   },
   "The blocklist is full, including removal records": {
-    "zh": "屏蔽名单记录已达上限（含解除记录）"
+    "zh": "屏蔽名单记录已达上限（含解除记录）",
+    "tr": "Kaldırma kayıtları dahil engel listesi dolu"
   },
   "Blocklist version is out of range": {
-    "zh": "屏蔽名单版本超出范围"
+    "zh": "屏蔽名单版本超出范围",
+    "tr": "Engel listesi sürümü aralık dışında"
   },
   "Blocklist sync code is too large": {
-    "zh": "屏蔽同步码过大"
+    "zh": "屏蔽同步码过大",
+    "tr": "Engel listesi eşitleme kodu çok büyük"
   },
   "The translation did not preserve item links; please retry": {
-    "zh": "译文未保留物品链接，请重试"
+    "zh": "译文未保留物品链接，请重试",
+    "tr": "Çeviri eşya bağlantılarını korumadı; yeniden deneyin"
   },
   "Invalid tab or channel name": {
-    "zh": "页签名称或频道名称无效"
+    "zh": "页签名称或频道名称无效",
+    "tr": "Sekme veya kanal adı geçersiz"
   },
   "Invalid chat tab format": {
-    "zh": "聊天页签格式错误"
+    "zh": "聊天页签格式错误",
+    "tr": "Sohbet sekmesi biçimi geçersiz"
   },
   "Unknown tab field: ": {
-    "zh": "未知页签字段："
+    "zh": "未知页签字段：",
+    "tr": "Bilinmeyen sekme alanı: "
   },
   "At most 64 channel conditions are allowed": {
-    "zh": "频道条件最多64项"
+    "zh": "频道条件最多64项",
+    "tr": "En fazla 64 kanal koşuluna izin verilir"
   },
   "Channel numbers must be between 1 and 999": {
     "zh": "频道编号需为1–999",
     "aliases": [
       "频道编号需为 1–999"
-    ]
+    ],
+    "tr": "Kanal numaraları 1–999 arasında olmalı"
   },
   "A channel condition must be a number or name": {
-    "zh": "频道条件须为编号或名称"
+    "zh": "频道条件须为编号或名称",
+    "tr": "Kanal koşulu numara veya ad olmalı"
   },
   "Between 1 and 16 chat tabs are required": {
-    "zh": "聊天页签需为1–16个"
+    "zh": "聊天页签需为1–16个",
+    "tr": "1–16 sohbet sekmesi gerekli"
   },
   "Invalid or duplicate tab ID": {
-    "zh": "页签ID错误或重复"
+    "zh": "页签ID错误或重复",
+    "tr": "Sekme kimliği geçersiz veya yinelenmiş"
   },
   "Invalid tab message types": {
-    "zh": "页签消息类型错误"
+    "zh": "页签消息类型错误",
+    "tr": "Sekme mesaj türleri geçersiz"
   },
   "Unsupported tab message type": {
-    "zh": "不支持的页签消息类型"
+    "zh": "不支持的页签消息类型",
+    "tr": "Sekme mesaj türü desteklenmiyor"
   },
   "Game chat layout is too large": {
-    "zh": "游戏窗口配置过大"
+    "zh": "游戏窗口配置过大",
+    "tr": "Oyun sohbet düzeni çok büyük"
   },
   "Game chat layout is nested too deeply": {
-    "zh": "游戏窗口配置嵌套过深"
+    "zh": "游戏窗口配置嵌套过深",
+    "tr": "Oyun sohbet düzeninde iç içe katman sayısı fazla"
   },
   "Game chat layout contains duplicate fields": {
-    "zh": "游戏窗口配置有重复字段"
+    "zh": "游戏窗口配置有重复字段",
+    "tr": "Oyun sohbet düzeninde yinelenen alanlar var"
   },
   "Unsupported game chat layout version": {
-    "zh": "不支持的游戏窗口配置版本"
+    "zh": "不支持的游戏窗口配置版本",
+    "tr": "Oyun sohbet düzeni sürümü desteklenmiyor"
   },
   "Invalid game window ID": {
-    "zh": "游戏窗口ID错误"
+    "zh": "游戏窗口ID错误",
+    "tr": "Oyun penceresi kimliği geçersiz"
   },
   "Could not read local file": {
-    "zh": "无法读取本地文件"
+    "zh": "无法读取本地文件",
+    "tr": "Yerel dosya okunamadı"
   },
   "File is too large": {
-    "zh": "文件过大"
+    "zh": "文件过大",
+    "tr": "Dosya çok büyük"
   },
   "File read was incomplete": {
-    "zh": "文件读取不完整"
+    "zh": "文件读取不完整",
+    "tr": "Dosya tam okunamadı"
   },
   "Could not save local file": {
-    "zh": "无法保存本地文件"
+    "zh": "无法保存本地文件",
+    "tr": "Yerel dosya kaydedilemedi"
   },
   "File write failed": {
-    "zh": "文件写入失败"
+    "zh": "文件写入失败",
+    "tr": "Dosyaya yazılamadı"
   },
   "File replacement failed": {
-    "zh": "文件替换失败"
+    "zh": "文件替换失败",
+    "tr": "Dosya değiştirilemedi"
   },
   "Could not set file permissions": {
-    "zh": "文件权限设置失败"
+    "zh": "文件权限设置失败",
+    "tr": "Dosya izinleri ayarlanamadı"
   },
   "The download URL is not valid UTF-8": {
-    "zh": "下载地址不是 UTF-8"
+    "zh": "下载地址不是 UTF-8",
+    "tr": "İndirme URL'si geçerli UTF-8 değil"
   },
   "Invalid model download limit": {
-    "zh": "模型下载限制无效"
+    "zh": "模型下载限制无效",
+    "tr": "Model indirme sınırı geçersiz"
   },
   "Could not initialize the model network connection": {
-    "zh": "模型网络初始化失败"
+    "zh": "模型网络初始化失败",
+    "tr": "Model ağ bağlantısı başlatılamadı"
   },
   "Model download exceeded its time limit": {
-    "zh": "模型下载总时长超时"
+    "zh": "模型下载总时长超时",
+    "tr": "Model indirmesi süre sınırını aştı"
   },
   "Model URLs must use HTTPS without embedded credentials": {
-    "zh": "模型地址必须为无凭据的 HTTPS"
+    "zh": "模型地址必须为无凭据的 HTTPS",
+    "tr": "Model URL'leri HTTPS kullanmalı ve kimlik bilgisi içermemeli"
   },
   "Could not connect to the model server": {
-    "zh": "模型连接失败"
+    "zh": "模型连接失败",
+    "tr": "Model sunucusuna bağlanılamadı"
   },
   "Could not initialize the network request": {
-    "zh": "网络请求初始化失败"
+    "zh": "网络请求初始化失败",
+    "tr": "Ağ isteği başlatılamadı"
   },
   "Invalid response from the model server": {
-    "zh": "模型服务器响应无效"
+    "zh": "模型服务器响应无效",
+    "tr": "Model sunucusunun yanıtı geçersiz"
   },
   "Invalid model redirect URL": {
-    "zh": "模型跳转地址无效"
+    "zh": "模型跳转地址无效",
+    "tr": "Model yönlendirme URL'si geçersiz"
   },
   "Model redirect failed": {
-    "zh": "模型跳转失败"
+    "zh": "模型跳转失败",
+    "tr": "Model yönlendirmesi başarısız"
   },
   "Model downloads cannot downgrade to HTTP": {
-    "zh": "模型禁止降级为 HTTP"
+    "zh": "模型禁止降级为 HTTP",
+    "tr": "Model indirmeleri HTTP'ye düşürülemez"
   },
   "Model HTTP ": {
-    "zh": "模型 HTTP "
+    "zh": "模型 HTTP ",
+    "tr": "Model HTTP "
   },
   "Could not write the model package": {
-    "zh": "无法写入模型包"
+    "zh": "无法写入模型包",
+    "tr": "Model paketi yazılamadı"
   },
   "Model download exceeds the size limit": {
-    "zh": "模型下载超过大小限制"
+    "zh": "模型下载超过大小限制",
+    "tr": "Model indirmesi boyut sınırını aşıyor"
   },
   "Model write failed": {
-    "zh": "模型写入失败"
+    "zh": "模型写入失败",
+    "tr": "Model yazılamadı"
   },
   "The model package is empty or could not be saved": {
-    "zh": "模型包为空或保存失败"
+    "zh": "模型包为空或保存失败",
+    "tr": "Model paketi boş veya kaydedilemedi"
   },
   "Too many model redirects": {
-    "zh": "模型跳转次数过多"
+    "zh": "模型跳转次数过多",
+    "tr": "Çok fazla model yönlendirmesi"
   },
   "Invalid settings format": {
-    "zh": "设置格式错误"
+    "zh": "设置格式错误",
+    "tr": "Ayar biçimi geçersiz"
   },
   "Invalid setting type: ": {
-    "zh": "设置字段类型错误："
+    "zh": "设置字段类型错误：",
+    "tr": "Ayar türü geçersiz: "
   },
   "Invalid window position or size": {
-    "zh": "窗口位置或尺寸无效"
+    "zh": "窗口位置或尺寸无效",
+    "tr": "Pencere konumu veya boyutu geçersiz"
   },
   "Log retention must be 0–3650 days": {
-    "zh": "日志保留天数需为 0–3650"
+    "zh": "日志保留天数需为 0–3650",
+    "tr": "Günlük saklama süresi 0–3650 gün olmalı"
   },
   "Prompts must contain 1–6000 characters": {
-    "zh": "提示词必须为 1–6000 字符"
+    "zh": "提示词必须为 1–6000 字符",
+    "tr": "İstemler 1–6000 karakter içermeli"
   },
   "The output prompt must contain {language}": {
-    "zh": "输出提示词必须包含 {language}"
+    "zh": "输出提示词必须包含 {language}",
+    "tr": "Çıkış istemi {language} içermeli"
   },
   "Unknown output style": {
-    "zh": "未知输出风格"
+    "zh": "未知输出风格",
+    "tr": "Bilinmeyen çıkış stili"
   },
   "Unsupported chat target language": {
-    "zh": "不支持的聊天目标语言"
+    "zh": "不支持的聊天目标语言",
+    "tr": "Sohbet hedef dili desteklenmiyor"
   },
   "Online API URLs must use HTTPS": {
-    "zh": "云端 API 地址必须使用 HTTPS"
+    "zh": "云端 API 地址必须使用 HTTPS",
+    "tr": "Çevrimiçi API URL'leri HTTPS kullanmalı"
   },
   "The model name cannot be empty": {
-    "zh": "模型名称不能为空"
+    "zh": "模型名称不能为空",
+    "tr": "Model adı boş olamaz"
   },
   "Invalid channel filter format": {
-    "zh": "频道范围格式错误"
+    "zh": "频道范围格式错误",
+    "tr": "Kanal filtresi biçimi geçersiz"
   },
   "Invalid channel group format": {
-    "zh": "频道组格式错误"
+    "zh": "频道组格式错误",
+    "tr": "Kanal grubu biçimi geçersiz"
   },
   "Invalid toggle setting": {
-    "zh": "开关设置错误"
+    "zh": "开关设置错误",
+    "tr": "Açma/kapama ayarı geçersiz"
   },
   "The active tab does not exist": {
-    "zh": "当前页签不存在"
+    "zh": "当前页签不存在",
+    "tr": "Etkin sekme mevcut değil"
   },
   "Appearance settings are out of range": {
-    "zh": "外观设置超出范围"
+    "zh": "外观设置超出范围",
+    "tr": "Görünüm ayarları aralık dışında"
   },
   "Invalid shortcut format": {
-    "zh": "快捷键格式错误"
+    "zh": "快捷键格式错误",
+    "tr": "Kısayol biçimi geçersiz"
   },
   "Previous message still translating, please wait; current input will be kept.": {
-    "zh": "上一条仍在翻译，请稍候；当前输入会保留。"
+    "zh": "上一条仍在翻译，请稍候；当前输入会保留。",
+    "tr": "Önceki mesaj hâlâ çevriliyor, lütfen bekleyin; yazdığınız metin korunacak."
   },
   "The translation queue is full": {
-    "zh": "翻译队列已满"
+    "zh": "翻译队列已满",
+    "tr": "Çeviri kuyruğu dolu"
   },
   "The task queue is full": {
-    "zh": "任务队列已满"
+    "zh": "任务队列已满",
+    "tr": "Görev kuyruğu dolu"
   },
   "The task queue is full; refresh the balance later": {
-    "zh": "任务队列已满，请稍后刷新余额"
+    "zh": "任务队列已满，请稍后刷新余额",
+    "tr": "Görev kuyruğu dolu; bakiyeyi daha sonra yenileyin"
   },
   "Request cancelled.": {
-    "zh": "请求已取消"
+    "zh": "请求已取消",
+    "tr": "İstek iptal edildi."
   },
   "Bergamot is currently available on Windows only": {
-    "zh": "Bergamot 当前只支持 Windows"
+    "zh": "Bergamot 当前只支持 Windows",
+    "tr": "Bergamot şu anda yalnızca Windows'ta kullanılabilir"
   },
   "CTranslate2 is currently available on Windows only": {
-    "zh": "CTranslate2 当前只支持 Windows"
+    "zh": "CTranslate2 当前只支持 Windows",
+    "tr": "CTranslate2 şu anda yalnızca Windows'ta kullanılabilir"
   },
   "The message is too long": {
-    "zh": "消息过长"
+    "zh": "消息过长",
+    "tr": "Mesaj çok uzun"
   },
   "The connection changed; the previous task was cancelled": {
-    "zh": "连接已切换，旧任务已取消"
+    "zh": "连接已切换，旧任务已取消",
+    "tr": "Bağlantı değişti; önceki görev iptal edildi"
   },
   "The player is blocked; translation skipped": {
-    "zh": "玩家已屏蔽，跳过翻译"
+    "zh": "玩家已屏蔽，跳过翻译",
+    "tr": "Oyuncu engellendi; çeviri atlandı"
   },
   "Select the native chat text region first": {
-    "zh": "请先框选原生聊天正文区域"
+    "zh": "请先框选原生聊天正文区域",
+    "tr": "Önce oyun sohbet metni alanını seçin"
   },
   "Install the selected OCR language data; a model is missing or failed verification": {
-    "zh": "请安装所选OCR语言包（模型缺失或校验失败）"
+    "zh": "请安装所选OCR语言包（模型缺失或校验失败）",
+    "tr": "Seçilen OCR dil verisini kurun; model eksik veya doğrulanamadı"
   },
   "The log directory cannot be a link": {
-    "zh": "日志目录不能是链接"
+    "zh": "日志目录不能是链接",
+    "tr": "Günlük klasörü bağlantı olamaz"
   },
   "Could not open the log file": {
-    "zh": "无法打开日志文件"
+    "zh": "无法打开日志文件",
+    "tr": "Günlük dosyası açılamadı"
   },
   "Could not write the log file": {
-    "zh": "写入日志文件失败"
+    "zh": "写入日志文件失败",
+    "tr": "Günlük dosyasına yazılamadı"
   },
   "Could not flush the log file": {
-    "zh": "刷新日志文件失败"
+    "zh": "刷新日志文件失败",
+    "tr": "Günlük dosyası diske aktarılamadı"
   },
   "OCR download cancelled": {
-    "zh": "OCR下载已取消"
+    "zh": "OCR下载已取消",
+    "tr": "OCR indirmesi iptal edildi"
   },
   "Unknown OCR language": {
-    "zh": "未知OCR语言"
+    "zh": "未知OCR语言",
+    "tr": "Bilinmeyen OCR dili"
   },
   "OCR language data failed verification": {
-    "zh": "OCR语言包校验失败"
+    "zh": "OCR语言包校验失败",
+    "tr": "OCR dil verisi doğrulanamadı"
   },
   "Invalid OCR settings; select at most three languages": {
-    "zh": "OCR设置无效，最多同时选择三种语言"
+    "zh": "OCR设置无效，最多同时选择三种语言",
+    "tr": "OCR ayarları geçersiz; en fazla üç dil seçin"
   },
   "Invalid OCR-only setting": {
-    "zh": "纯OCR开关无效"
+    "zh": "纯OCR开关无效",
+    "tr": "Yalnızca OCR ayarı geçersiz"
   },
   "Invalid OCR region": {
-    "zh": "OCR区域无效"
+    "zh": "OCR区域无效",
+    "tr": "OCR alanı geçersiz"
   },
   "The OCR region is out of bounds": {
-    "zh": "OCR区域超出范围"
+    "zh": "OCR区域超出范围",
+    "tr": "OCR alanı sınırların dışında"
   },
   "The OCR region must fit within the client area and contain at most two million pixels": {
-    "zh": "OCR区域须位于客户区内且不超过200万像素"
+    "zh": "OCR区域须位于客户区内且不超过200万像素",
+    "tr": "OCR alanı pencerenin istemci alanına sığmalı ve en fazla iki milyon piksel içermeli"
   },
   "OCR fallback capture is not available on this platform": {
-    "zh": "当前平台尚未提供OCR备用捕获"
+    "zh": "当前平台尚未提供OCR备用捕获",
+    "tr": "Bu platformda OCR yedek yakalama kullanılamıyor"
   },
   "OCR recognition is not available on this platform": {
-    "zh": "当前平台尚未提供OCR识别"
+    "zh": "当前平台尚未提供OCR识别",
+    "tr": "Bu platformda OCR tanıma kullanılamıyor"
   },
   "Save an API key for this connection or select no authentication in advanced settings": {
-    "zh": "请保存当前连接的 API Key，或在高级设置中选择无需鉴权"
+    "zh": "请保存当前连接的 API Key，或在高级设置中选择无需鉴权",
+    "tr": "Bu bağlantının API anahtarını kaydedin veya gelişmiş ayarlardan kimlik doğrulamayı kapatın"
   },
   "The selected connection does not exist": {
-    "zh": "当前连接不存在"
+    "zh": "当前连接不存在",
+    "tr": "Seçilen bağlantı mevcut değil"
   },
   "Local translation connections are currently available on Windows only": {
-    "zh": "本地翻译连接目前只支持 Windows"
+    "zh": "本地翻译连接目前只支持 Windows",
+    "tr": "Yerel çeviri bağlantıları şu anda yalnızca Windows'ta kullanılabilir"
   },
   "This connection uses a local engine and sends no HTTP requests": {
-    "zh": "此连接使用本地引擎，不发送 HTTP 请求"
+    "zh": "此连接使用本地引擎，不发送 HTTP 请求",
+    "tr": "Bu bağlantı yerel motor kullanır ve HTTP isteği göndermez"
   },
   "The balance response contains no valid amount; check the field path in advanced settings": {
-    "zh": "余额响应中没有有效的金额字段，请检查高级设置中的字段路径"
+    "zh": "余额响应中没有有效的金额字段，请检查高级设置中的字段路径",
+    "tr": "Bakiye yanıtında geçerli tutar yok; gelişmiş ayarlardaki alan yolunu kontrol edin"
   },
   "Enter skin colors as #RRGGBB, for example #282828": {
-    "zh": "皮肤颜色请填写 #RRGGBB，例如 #282828"
+    "zh": "皮肤颜色请填写 #RRGGBB，例如 #282828",
+    "tr": "Görünüm renklerini #RRGGBB biçiminde girin; örneğin #282828"
   },
   "Invalid custom color format": {
-    "zh": "自定义配色格式错误"
+    "zh": "自定义配色格式错误",
+    "tr": "Özel renk biçimi geçersiz"
   },
   "Invalid saved background opacity format": {
-    "zh": "背景透明度记忆格式错误"
+    "zh": "背景透明度记忆格式错误",
+    "tr": "Kayıtlı arka plan opaklık biçimi geçersiz"
   },
   "Saved background opacity is out of range": {
-    "zh": "背景透明度记忆超出范围"
+    "zh": "背景透明度记忆超出范围",
+    "tr": "Kayıtlı arka plan opaklığı aralık dışında"
   },
   "Unknown design style": {
-    "zh": "未知设计风格"
+    "zh": "未知设计风格",
+    "tr": "Bilinmeyen tasarım stili"
   },
   "The palette does not match the design": {
-    "zh": "风格配色不匹配"
+    "zh": "风格配色不匹配",
+    "tr": "Palet tasarımla eşleşmiyor"
   },
   "Invalid community skin palette": {
-    "zh": "社区皮肤配色格式错误"
+    "zh": "社区皮肤配色格式错误",
+    "tr": "Topluluk görünümü paleti geçersiz"
   },
   "Invalid saved appearance format": {
-    "zh": "风格记忆格式错误"
+    "zh": "风格记忆格式错误",
+    "tr": "Kayıtlı görünüm biçimi geçersiz"
   },
   "Runtime replacement and rollback failed; the previous runtime is retained at ": {
-    "zh": "运行环境替换和回滚失败，旧环境保留在 "
+    "zh": "运行环境替换和回滚失败，旧环境保留在 ",
+    "tr": "Çalışma ortamı değiştirilemedi ve geri alınamadı; önceki ortam burada korundu: "
   },
   "UserData must stay inside the application folder": {
-    "zh": "UserData 必须位于程序目录内"
+    "zh": "UserData 必须位于程序目录内",
+    "tr": "UserData uygulama klasörünün içinde kalmalı"
   },
   "Theme fields must be objects": {
-    "zh": "主题字段必须是对象"
+    "zh": "主题字段必须是对象",
+    "tr": "Tema alanları nesne olmalı"
   },
   "Unsupported theme field: ": {
-    "zh": "不支持的主题字段："
+    "zh": "不支持的主题字段：",
+    "tr": "Tema alanı desteklenmiyor: "
   },
   "Invalid theme text format: ": {
-    "zh": "主题文字格式错误："
+    "zh": "主题文字格式错误：",
+    "tr": "Tema metin biçimi geçersiz: "
   },
   "Invalid theme text length or content: ": {
-    "zh": "主题文字长度或内容错误："
+    "zh": "主题文字长度或内容错误：",
+    "tr": "Tema metni uzunluğu veya içeriği geçersiz: "
   },
   "Theme dimensions must be integers: ": {
-    "zh": "主题尺寸必须为整数："
+    "zh": "主题尺寸必须为整数：",
+    "tr": "Tema boyutları tam sayı olmalı: "
   },
   "Theme dimension is out of range: ": {
-    "zh": "主题尺寸超出范围："
+    "zh": "主题尺寸超出范围：",
+    "tr": "Tema boyutu aralık dışında: "
   },
   "Invalid theme boolean value": {
-    "zh": "主题布尔值错误"
+    "zh": "主题布尔值错误",
+    "tr": "Tema mantıksal değeri geçersiz"
   },
   "Could not read the theme file": {
-    "zh": "无法读取主题文件"
+    "zh": "无法读取主题文件",
+    "tr": "Tema dosyası okunamadı"
   },
   "The theme file exceeds 64 KiB": {
-    "zh": "主题文件超过64KiB"
+    "zh": "主题文件超过64KiB",
+    "tr": "Tema dosyası 64 KiB sınırını aşıyor"
   },
   "The theme is nested too deeply": {
-    "zh": "主题嵌套过深"
+    "zh": "主题嵌套过深",
+    "tr": "Temada iç içe katman sayısı fazla"
   },
   "The theme contains duplicate fields": {
-    "zh": "主题包含重复字段"
+    "zh": "主题包含重复字段",
+    "tr": "Tema yinelenen alanlar içeriyor"
   },
   "Skin not found: ": {
-    "zh": "找不到皮肤："
+    "zh": "找不到皮肤：",
+    "tr": "Görünüm bulunamadı: "
   },
   "Unsupported theme schema version": {
-    "zh": "不支持的主题协议版本"
+    "zh": "不支持的主题协议版本",
+    "tr": "Tema şema sürümü desteklenmiyor"
   },
   "Theme IDs must use author.name and the name cannot be empty": {
-    "zh": "主题ID需为作者.名称，且名称不能为空"
+    "zh": "主题ID需为作者.名称，且名称不能为空",
+    "tr": "Tema kimliği author.name biçiminde olmalı; ad boş olamaz"
   },
   "Themes can inherit only from built-in bases": {
-    "zh": "主题只能继承内置基础主题"
+    "zh": "主题只能继承内置基础主题",
+    "tr": "Temalar yalnızca yerleşik tabanlardan türetilebilir"
   },
   "Community themes cannot define built-in palette lists": {
-    "zh": "社区主题不接受内置配色表"
+    "zh": "社区主题不接受内置配色表",
+    "tr": "Topluluk temaları yerleşik palet listeleri tanımlayamaz"
   },
   "The slider track cannot be thicker than the thumb": {
-    "zh": "轨道不能粗于滑块"
+    "zh": "轨道不能粗于滑块",
+    "tr": "Kaydırıcı yolu tutamaçtan kalın olamaz"
   },
   "The font family must be system-sans, system-mono or system-serif": {
-    "zh": "字体类型只能为system-sans、system-mono或system-serif"
+    "zh": "字体类型只能为system-sans、system-mono或system-serif",
+    "tr": "Yazı tipi ailesi system-sans, system-mono veya system-serif olmalı"
   },
   "CJK fonts must use the system fallback": {
-    "zh": "中文字体须使用system回退"
+    "zh": "中文字体须使用system回退",
+    "tr": "CJK yazı tipleri sistem yedek yazı tipini kullanmalı"
   },
   "Unknown toggle style": {
-    "zh": "未知开关样式"
+    "zh": "未知开关样式",
+    "tr": "Bilinmeyen anahtar stili"
   },
   "Unknown slider style": {
-    "zh": "未知滑块样式"
+    "zh": "未知滑块样式",
+    "tr": "Bilinmeyen kaydırıcı stili"
   },
   "Unknown frame style": {
-    "zh": "未知边框样式"
+    "zh": "未知边框样式",
+    "tr": "Bilinmeyen çerçeve stili"
   },
   "Unknown navigation style": {
-    "zh": "未知导航样式"
+    "zh": "未知导航样式",
+    "tr": "Bilinmeyen gezinme stili"
   },
   "Unknown menu marker": {
-    "zh": "未知菜单标记"
+    "zh": "未知菜单标记",
+    "tr": "Bilinmeyen menü işareti"
   },
   "Unknown chat tab style": {
-    "zh": "未知聊天页签样式"
+    "zh": "未知聊天页签样式",
+    "tr": "Bilinmeyen sohbet sekmesi stili"
   },
   "Invalid theme background opacity format": {
-    "zh": "主题背景透明度格式错误"
+    "zh": "主题背景透明度格式错误",
+    "tr": "Tema arka plan opaklık biçimi geçersiz"
   },
   "Theme background opacity is out of range": {
-    "zh": "主题背景透明度超出范围"
+    "zh": "主题背景透明度超出范围",
+    "tr": "Tema arka plan opaklığı aralık dışında"
   },
   "The built-in theme has no palette list": {
-    "zh": "内置主题缺少配色表"
+    "zh": "内置主题缺少配色表",
+    "tr": "Yerleşik temanın palet listesi yok"
   },
   "Duplicate palette ID": {
-    "zh": "重复配色ID"
+    "zh": "重复配色ID",
+    "tr": "Yinelenen palet kimliği"
   },
   "Linked theme files are not supported": {
-    "zh": "不加载符号链接主题"
+    "zh": "不加载符号链接主题",
+    "tr": "Bağlantılı tema dosyaları desteklenmiyor"
   },
   "The skin directory name must match its ID": {
-    "zh": "皮肤目录名必须与ID一致"
+    "zh": "皮肤目录名必须与ID一致",
+    "tr": "Görünüm klasörünün adı kimliğiyle eşleşmeli"
   },
   "Duplicate theme ID": {
-    "zh": "重复主题ID"
+    "zh": "重复主题ID",
+    "tr": "Yinelenen tema kimliği"
   },
   "The palette does not match the skin": {
-    "zh": "皮肤与配色不匹配"
+    "zh": "皮肤与配色不匹配",
+    "tr": "Palet görünümle eşleşmiyor"
   },
   "Unknown palette": {
-    "zh": "未知配色"
+    "zh": "未知配色",
+    "tr": "Bilinmeyen palet"
   },
   "No community skin directory is configured": {
-    "zh": "没有配置社区皮肤目录"
+    "zh": "没有配置社区皮肤目录",
+    "tr": "Topluluk görünümü klasörü ayarlanmamış"
   },
   "The skin directory cannot be a symbolic link": {
     "zh": "皮肤目录不允许符号链接",
     "aliases": [
       "皮肤目录不能是符号链接"
-    ]
+    ],
+    "tr": "Görünüm klasörü sembolik bağlantı olamaz"
   },
   "The skin directory is out of bounds": {
-    "zh": "皮肤目录超出范围"
+    "zh": "皮肤目录超出范围",
+    "tr": "Görünüm klasörü sınırların dışında"
   },
   "The community skin limit has been reached": {
-    "zh": "社区皮肤数量已达上限"
+    "zh": "社区皮肤数量已达上限",
+    "tr": "Topluluk görünümü sınırına ulaşıldı"
   },
   "Could not set the portable temporary directory": {
-    "zh": "无法设置便携临时目录"
+    "zh": "无法设置便携临时目录",
+    "tr": "Taşınabilir geçici klasör ayarlanamadı"
   },
   "Could not set the portable cache directory": {
-    "zh": "无法设置便携缓存目录"
+    "zh": "无法设置便携缓存目录",
+    "tr": "Taşınabilir önbellek klasörü ayarlanamadı"
   },
   "Could not locate the application directory": {
-    "zh": "找不到程序目录"
+    "zh": "找不到程序目录",
+    "tr": "Uygulama klasörü bulunamadı"
   },
   "Windows could not read or save local credentials": {
-    "zh": "Windows 无法读取或保存本机凭据"
+    "zh": "Windows 无法读取或保存本机凭据",
+    "tr": "Windows yerel kimlik bilgilerini okuyamadı veya kaydedemedi"
   },
   "Could not identify this device": {
-    "zh": "无法识别当前设备"
+    "zh": "无法识别当前设备",
+    "tr": "Bu cihaz tanımlanamadı"
   },
   "Could not read the device identifier": {
-    "zh": "无法读取设备标识"
+    "zh": "无法读取设备标识",
+    "tr": "Cihaz kimliği okunamadı"
   },
   "The device identifier is empty": {
-    "zh": "设备标识为空"
+    "zh": "设备标识为空",
+    "tr": "Cihaz kimliği boş"
   },
   "Plain HTTP is allowed only for the fixed local Ollama address": {
-    "zh": "明文HTTP只允许固定的本机 Ollama 地址"
+    "zh": "明文HTTP只允许固定的本机 Ollama 地址",
+    "tr": "Düz HTTP'ye yalnızca sabit yerel Ollama adresinde izin verilir"
   },
   "Local Ollama requests cannot include keys or custom headers": {
-    "zh": "本地 Ollama 请求不能携带密钥或自定义请求头"
+    "zh": "本地 Ollama 请求不能携带密钥或自定义请求头",
+    "tr": "Yerel Ollama istekleri anahtar veya özel üstbilgi içeremez"
   },
   "Invalid API URL; online connections must use HTTPS": {
-    "zh": "API 地址无效，云端连接必须使用 HTTPS"
+    "zh": "API 地址无效，云端连接必须使用 HTTPS",
+    "tr": "API URL'si geçersiz; çevrimiçi bağlantılar HTTPS kullanmalı"
   },
   "Could not initialize networking": {
-    "zh": "网络初始化失败"
+    "zh": "网络初始化失败",
+    "tr": "Ağ başlatılamadı"
   },
   "Could not connect to the API": {
-    "zh": "API连接失败"
+    "zh": "API连接失败",
+    "tr": "API'ye bağlanılamadı"
   },
   "Could not initialize the API request": {
-    "zh": "API请求初始化失败"
+    "zh": "API请求初始化失败",
+    "tr": "API isteği başlatılamadı"
   },
   "Invalid API key format": {
-    "zh": "API Key 格式错误"
+    "zh": "API Key 格式错误",
+    "tr": "API anahtarı biçimi geçersiz"
   },
   "The API request is too large": {
-    "zh": "API 请求过大"
+    "zh": "API 请求过大",
+    "tr": "API isteği çok büyük"
   },
   "Invalid API response": {
-    "zh": "API 响应无效"
+    "zh": "API 响应无效",
+    "tr": "API yanıtı geçersiz"
   },
   "The local Ollama request failed (HTTP ": {
-    "zh": "本地 Ollama 请求失败（HTTP "
+    "zh": "本地 Ollama 请求失败（HTTP ",
+    "tr": "Yerel Ollama isteği başarısız (HTTP "
   },
   "); check the model name and Ollama service": {
-    "zh": "），请检查模型名称和 Ollama 服务"
+    "zh": "），请检查模型名称和 Ollama 服务",
+    "tr": "); model adını ve Ollama hizmetini kontrol edin"
   },
   "The API request timed out": {
-    "zh": "API 请求超时"
+    "zh": "API 请求超时",
+    "tr": "API isteği zaman aşımına uğradı"
   },
   "The API response is too large": {
-    "zh": "API 响应过大"
+    "zh": "API 响应过大",
+    "tr": "API yanıtı çok büyük"
   },
   "The API returned invalid JSON": {
-    "zh": "API 未返回有效JSON"
+    "zh": "API 未返回有效JSON",
+    "tr": "API geçersiz JSON döndürdü"
   },
   "Could not initialize region capture": {
-    "zh": "无法初始化区域截屏"
+    "zh": "无法初始化区域截屏",
+    "tr": "Alan yakalama başlatılamadı"
   },
   "Invalid capture region": {
-    "zh": "截屏区域无效"
+    "zh": "截屏区域无效",
+    "tr": "Yakalama alanı geçersiz"
   },
   "Could not create the capture buffer": {
-    "zh": "截屏缓冲区创建失败"
+    "zh": "截屏缓冲区创建失败",
+    "tr": "Yakalama tamponu oluşturulamadı"
   },
   "Could not read the screen region": {
-    "zh": "屏幕区域读取失败"
+    "zh": "屏幕区域读取失败",
+    "tr": "Ekran alanı okunamadı"
   },
   "A Bergamot model file is missing or too large": {
-    "zh": "Bergamot 模型文件缺失或过大"
+    "zh": "Bergamot 模型文件缺失或过大",
+    "tr": "Bergamot model dosyası eksik veya çok büyük"
   },
   "Could not read the Bergamot model": {
-    "zh": "Bergamot 模型读取失败"
+    "zh": "Bergamot 模型读取失败",
+    "tr": "Bergamot modeli okunamadı"
   },
   "Bergamot input is empty or too long": {
-    "zh": "Bergamot 输入为空或过长"
+    "zh": "Bergamot 输入为空或过长",
+    "tr": "Bergamot girdisi boş veya çok uzun"
   },
   "Bergamot components are missing. Install the full package with models.": {
-    "zh": "缺少 Bergamot 本地组件，请安装包含模型的完整版本"
+    "zh": "缺少 Bergamot 本地组件，请安装包含模型的完整版本",
+    "tr": "Bergamot bileşenleri eksik. Modelleri içeren tam paketi kurun."
   },
   "The Bergamot model path contains unsupported characters": {
-    "zh": "Bergamot 模型路径包含不支持的字符"
+    "zh": "Bergamot 模型路径包含不支持的字符",
+    "tr": "Bergamot model yolu desteklenmeyen karakterler içeriyor"
   },
   "The Bergamot model path is too long": {
-    "zh": "Bergamot 模型路径过长"
+    "zh": "Bergamot 模型路径过长",
+    "tr": "Bergamot model yolu çok uzun"
   },
   "Invalid Bergamot response status": {
-    "zh": "Bergamot 响应状态无效"
+    "zh": "Bergamot 响应状态无效",
+    "tr": "Bergamot yanıt durumu geçersiz"
   },
   "The Bergamot response is too long": {
-    "zh": "Bergamot 响应过长"
+    "zh": "Bergamot 响应过长",
+    "tr": "Bergamot yanıtı çok uzun"
   },
   "Bergamot translation failed: ": {
-    "zh": "Bergamot 翻译失败："
+    "zh": "Bergamot 翻译失败：",
+    "tr": "Bergamot çevirisi başarısız: "
   },
   "Bergamot returned no translation": {
-    "zh": "Bergamot 未返回译文"
+    "zh": "Bergamot 未返回译文",
+    "tr": "Bergamot çeviri döndürmedi"
   },
   "Bergamot engine verification failed": {
-    "zh": "Bergamot 引擎文件校验失败"
+    "zh": "Bergamot 引擎文件校验失败",
+    "tr": "Bergamot motoru doğrulanamadı"
   },
   "Could not create the Bergamot output pipe": {
-    "zh": "无法创建 Bergamot 输出管道"
+    "zh": "无法创建 Bergamot 输出管道",
+    "tr": "Bergamot çıkış kanalı oluşturulamadı"
   },
   "Could not create the Bergamot input pipe": {
-    "zh": "无法创建 Bergamot 输入管道"
+    "zh": "无法创建 Bergamot 输入管道",
+    "tr": "Bergamot giriş kanalı oluşturulamadı"
   },
   "Could not prepare the Bergamot log channel": {
-    "zh": "无法准备 Bergamot 日志通道"
+    "zh": "无法准备 Bergamot 日志通道",
+    "tr": "Bergamot günlük kanalı hazırlanamadı"
   },
   "Could not start the local Bergamot engine": {
-    "zh": "无法启动 Bergamot 本地引擎"
+    "zh": "无法启动 Bergamot 本地引擎",
+    "tr": "Yerel Bergamot motoru başlatılamadı"
   },
   "Incompatible Bergamot engine version": {
-    "zh": "Bergamot 引擎版本不兼容"
+    "zh": "Bergamot 引擎版本不兼容",
+    "tr": "Bergamot motor sürümü uyumsuz"
   },
   "The Bergamot input pipe is closed": {
-    "zh": "Bergamot 输入管道已关闭"
+    "zh": "Bergamot 输入管道已关闭",
+    "tr": "Bergamot giriş kanalı kapalı"
   },
   "The Bergamot engine exited": {
-    "zh": "Bergamot 引擎已退出"
+    "zh": "Bergamot 引擎已退出",
+    "tr": "Bergamot motoru kapandı"
   },
   "Bergamot translation timed out": {
-    "zh": "Bergamot 翻译超时"
+    "zh": "Bergamot 翻译超时",
+    "tr": "Bergamot çevirisi zaman aşımına uğradı"
   },
   "Could not read the Bergamot translation": {
-    "zh": "无法读取 Bergamot 译文"
+    "zh": "无法读取 Bergamot 译文",
+    "tr": "Bergamot çevirisi okunamadı"
   },
   "The Bergamot response header is too long": {
-    "zh": "Bergamot 响应头过长"
+    "zh": "Bergamot 响应头过长",
+    "tr": "Bergamot yanıt başlığı çok uzun"
   },
   "Model preparation cancelled": {
-    "zh": "模型准备已取消"
+    "zh": "模型准备已取消",
+    "tr": "Model hazırlama iptal edildi"
   },
   "Could not verify the model": {
-    "zh": "无法校验模型"
+    "zh": "无法校验模型",
+    "tr": "Model doğrulanamadı"
   },
   "Model verification failed": {
-    "zh": "模型校验失败"
+    "zh": "模型校验失败",
+    "tr": "Model doğrulaması başarısız"
   },
   "Could not read the model": {
-    "zh": "模型读取失败"
+    "zh": "模型读取失败",
+    "tr": "Model okunamadı"
   },
   "This local engine has no pack for the selected language": {
-    "zh": "当前本地引擎不支持所选语言"
+    "zh": "当前本地引擎不支持所选语言",
+    "tr": "Bu yerel motorda seçilen dil için paket yok"
   },
   "CTranslate2 native component verification failed; reinstall the complete package": {
-    "zh": "CTranslate2 原生组件校验失败，请重新安装完整包"
+    "zh": "CTranslate2 原生组件校验失败，请重新安装完整包",
+    "tr": "CTranslate2 yerel bileşeni doğrulanamadı; tam paketi yeniden kurun"
   },
   "CTranslate2 file size or SHA-256 verification failed": {
-    "zh": "CTranslate2 文件大小或SHA-256校验失败"
+    "zh": "CTranslate2 文件大小或SHA-256校验失败",
+    "tr": "CTranslate2 dosya boyutu veya SHA-256 doğrulaması başarısız"
   },
   "Invalid CTranslate2 model directory": {
-    "zh": "CTranslate2 模型目录无效"
+    "zh": "CTranslate2 模型目录无效",
+    "tr": "CTranslate2 model dizini geçersiz"
   },
   "Invalid CTranslate2 model source": {
-    "zh": "CTranslate2 模型来源无效"
+    "zh": "CTranslate2 模型来源无效",
+    "tr": "CTranslate2 model kaynağı geçersiz"
   },
   "The CTranslate2 model files are incomplete": {
-    "zh": "CTranslate2 模型文件不完整"
+    "zh": "CTranslate2 模型文件不完整",
+    "tr": "CTranslate2 model dosyaları eksik"
   },
   "Invalid CTranslate2 file manifest": {
-    "zh": "CTranslate2 文件清单无效"
+    "zh": "CTranslate2 文件清单无效",
+    "tr": "CTranslate2 dosya manifesti geçersiz"
   },
   "Invalid CTranslate2 native runtime manifest": {
-    "zh": "CTranslate2 原生组件清单无效"
+    "zh": "CTranslate2 原生组件清单无效",
+    "tr": "CTranslate2 yerel çalışma ortamı manifesti geçersiz"
   },
   "CTranslate2 native component is missing; install the complete package": {
-    "zh": "缺少 CTranslate2 原生组件，请安装完整包"
+    "zh": "缺少 CTranslate2 原生组件，请安装完整包",
+    "tr": "CTranslate2 yerel bileşeni eksik; tam paketi kurun"
   },
   "Select at least one language pack": {
-    "zh": "请至少选择一个语言包"
+    "zh": "请至少选择一个语言包",
+    "tr": "En az bir dil paketi seçin"
   },
   "A language pack is being prepared. Try again shortly.": {
-    "zh": "语言包正在准备，请稍后重试"
+    "zh": "语言包正在准备，请稍后重试",
+    "tr": "Bir dil paketi hazırlanıyor. Biraz sonra yeniden deneyin."
   },
   "Prepare the CTranslate2 runtime and language packs in settings": {
-    "zh": "请在设置中准备 CTranslate2 运行环境和语言包"
+    "zh": "请在设置中准备 CTranslate2 运行环境和语言包",
+    "tr": "CTranslate2 çalışma ortamını ve dil paketlerini ayarlardan hazırlayın"
   },
   "Model copy verification failed": {
-    "zh": "模型复制校验失败"
+    "zh": "模型复制校验失败",
+    "tr": "Model kopyası doğrulanamadı"
   },
   "Language pack missing. Prepare it in Settings before playing.": {
-    "zh": "语言包未准备，请在设置中下载当前语言包"
+    "zh": "语言包未准备，请在设置中下载当前语言包",
+    "tr": "Dil paketi eksik. Oynamadan önce Ayarlar'dan hazırlayın."
   },
   "Could not commit the language pack file": {
-    "zh": "无法提交语言包文件"
+    "zh": "无法提交语言包文件",
+    "tr": "Dil paketi dosyası tamamlanamadı"
   },
   "CTranslate2 input is empty or too long": {
-    "zh": "CTranslate2 输入为空或过长"
+    "zh": "CTranslate2 输入为空或过长",
+    "tr": "CTranslate2 girdisi boş veya çok uzun"
   },
   "Invalid CTranslate2 response status": {
-    "zh": "CTranslate2 响应状态无效"
+    "zh": "CTranslate2 响应状态无效",
+    "tr": "CTranslate2 yanıt durumu geçersiz"
   },
   "The CTranslate2 response is too long": {
-    "zh": "CTranslate2 响应过长"
+    "zh": "CTranslate2 响应过长",
+    "tr": "CTranslate2 yanıtı çok uzun"
   },
   "CTranslate2 translation failed: ": {
-    "zh": "CTranslate2 翻译失败："
+    "zh": "CTranslate2 翻译失败：",
+    "tr": "CTranslate2 çevirisi başarısız: "
   },
   "CTranslate2 returned no translation": {
-    "zh": "CTranslate2 未返回译文"
+    "zh": "CTranslate2 未返回译文",
+    "tr": "CTranslate2 çeviri döndürmedi"
   },
   "Could not create the CTranslate2 input pipe": {
-    "zh": "无法创建 CTranslate2 输入管道"
+    "zh": "无法创建 CTranslate2 输入管道",
+    "tr": "CTranslate2 giriş kanalı oluşturulamadı"
   },
   "Could not create the CTranslate2 output pipe": {
-    "zh": "无法创建 CTranslate2 输出管道"
+    "zh": "无法创建 CTranslate2 输出管道",
+    "tr": "CTranslate2 çıkış kanalı oluşturulamadı"
   },
   "Could not prepare the CTranslate2 log channel": {
-    "zh": "无法准备 CTranslate2 日志通道"
+    "zh": "无法准备 CTranslate2 日志通道",
+    "tr": "CTranslate2 günlük kanalı hazırlanamadı"
   },
   "Could not start the local CTranslate2 engine": {
-    "zh": "无法启动 CTranslate2 本地引擎"
+    "zh": "无法启动 CTranslate2 本地引擎",
+    "tr": "Yerel CTranslate2 motoru başlatılamadı"
   },
   "The CTranslate2 engine version is incompatible or startup failed": {
-    "zh": "CTranslate2 引擎版本不兼容或启动失败"
+    "zh": "CTranslate2 引擎版本不兼容或启动失败",
+    "tr": "CTranslate2 motor sürümü uyumsuz veya başlangıç başarısız"
   },
   "The CTranslate2 input pipe is closed": {
-    "zh": "CTranslate2 输入管道已关闭"
+    "zh": "CTranslate2 输入管道已关闭",
+    "tr": "CTranslate2 giriş kanalı kapalı"
   },
   "The CTranslate2 engine exited": {
-    "zh": "CTranslate2 引擎已退出"
+    "zh": "CTranslate2 引擎已退出",
+    "tr": "CTranslate2 motoru kapandı"
   },
   "CTranslate2 translation timed out": {
-    "zh": "CTranslate2 翻译超时"
+    "zh": "CTranslate2 翻译超时",
+    "tr": "CTranslate2 çevirisi zaman aşımına uğradı"
   },
   "Could not read the CTranslate2 translation": {
-    "zh": "无法读取 CTranslate2 译文"
+    "zh": "无法读取 CTranslate2 译文",
+    "tr": "CTranslate2 çevirisi okunamadı"
   },
   "The CTranslate2 engine handshake is too long": {
-    "zh": "CTranslate2 引擎握手过长"
+    "zh": "CTranslate2 引擎握手过长",
+    "tr": "CTranslate2 motor el sıkışması çok uzun"
   },
   "A model file is missing or too large": {
-    "zh": "模型文件缺失或过大"
+    "zh": "模型文件缺失或过大",
+    "tr": "Model dosyası eksik veya çok büyük"
   },
   "Invalid Bergamot model manifest": {
-    "zh": "Bergamot 模型清单无效"
+    "zh": "Bergamot 模型清单无效",
+    "tr": "Bergamot model manifesti geçersiz"
   },
   "The Bergamot manifest contains an invalid file": {
-    "zh": "Bergamot 模型清单包含无效文件"
+    "zh": "Bergamot 模型清单包含无效文件",
+    "tr": "Bergamot manifestinde geçersiz dosya var"
   },
   "The Bergamot manifest contains duplicate file roles": {
-    "zh": "Bergamot 模型清单包含重复文件类型"
+    "zh": "Bergamot 模型清单包含重复文件类型",
+    "tr": "Bergamot manifestinde yinelenen dosya rolleri var"
   },
   "The Bergamot model manifest is incomplete": {
-    "zh": "Bergamot 模型清单不完整"
+    "zh": "Bergamot 模型清单不完整",
+    "tr": "Bergamot model manifesti eksik"
   },
   "Compressed Bergamot model verification failed": {
-    "zh": "Bergamot 压缩模型校验失败"
+    "zh": "Bergamot 压缩模型校验失败",
+    "tr": "Sıkıştırılmış Bergamot modeli doğrulanamadı"
   },
   "Bergamot model unpacking failed": {
-    "zh": "Bergamot 模型解压失败"
+    "zh": "Bergamot 模型解压失败",
+    "tr": "Bergamot modeli açılamadı"
   },
   "Bundled model files are missing. Reinstall the full package.": {
-    "zh": "随包语言文件缺失，请重新安装完整包"
+    "zh": "随包语言文件缺失，请重新安装完整包",
+    "tr": "Paketle gelen model dosyaları eksik. Tam paketi yeniden kurun."
   },
   "Bergamot model verification failed": {
-    "zh": "Bergamot 模型校验失败"
+    "zh": "Bergamot 模型校验失败",
+    "tr": "Bergamot modeli doğrulanamadı"
   },
   "The game size or DPI changed; select the OCR region again": {
-    "zh": "游戏尺寸或DPI变化，请重新框选OCR区域"
+    "zh": "游戏尺寸或DPI变化，请重新框选OCR区域",
+    "tr": "Oyun boyutu veya DPI değişti; OCR alanını yeniden seçin"
   },
   "Game-window OCR capture is not supported by this system": {
-    "zh": "系统不支持游戏窗口OCR捕获"
+    "zh": "系统不支持游戏窗口OCR捕获",
+    "tr": "Bu sistem oyun penceresi OCR yakalamasını desteklemiyor"
   },
   "The OCR region does not match the window image; select it again": {
-    "zh": "OCR选区与窗口画面不一致，请重新框选"
+    "zh": "OCR选区与窗口画面不一致，请重新框选",
+    "tr": "OCR alanı pencere görüntüsüyle eşleşmiyor; yeniden seçin"
   },
   "Could not load the OCR model; install the selected language data": {
-    "zh": "OCR模型加载失败，请安装所选语言包"
+    "zh": "OCR模型加载失败，请安装所选语言包",
+    "tr": "OCR modeli yüklenemedi; seçilen dil verisini kurun"
   },
   "OCR recognition failed or timed out": {
-    "zh": "OCR识别超时或失败"
+    "zh": "OCR识别超时或失败",
+    "tr": "OCR tanıma başarısız veya zaman aşımına uğradı"
   },
   "Could not read the process environment": {
-    "zh": "无法读取进程环境"
+    "zh": "无法读取进程环境",
+    "tr": "İşlem ortamı okunamadı"
   },
   "Could not inspect the local Ollama port": {
-    "zh": "无法检查本地 Ollama 端口"
+    "zh": "无法检查本地 Ollama 端口",
+    "tr": "Yerel Ollama bağlantı noktası incelenemedi"
   },
   "Ollama is preparing models. Retry shortly.": {
-    "zh": "Ollama 正在准备模型，请稍后重试"
+    "zh": "Ollama 正在准备模型，请稍后重试",
+    "tr": "Ollama modelleri hazırlıyor. Biraz sonra yeniden deneyin."
   },
   "Download portable Ollama and the selected model first": {
-    "zh": "请先下载便携 Ollama 和所选模型"
+    "zh": "请先下载便携 Ollama 和所选模型",
+    "tr": "Önce taşınabilir Ollama'yı ve seçilen modeli indirin"
   },
   "The portable Ollama port is occupied by another process": {
-    "zh": "便携 Ollama 端口被其他进程占用"
+    "zh": "便携 Ollama 端口被其他进程占用",
+    "tr": "Taşınabilir Ollama bağlantı noktasını başka bir işlem kullanıyor"
   },
   "Could not create the Ollama process container": {
-    "zh": "无法创建 Ollama 进程容器"
+    "zh": "无法创建 Ollama 进程容器",
+    "tr": "Ollama işlem kapsayıcısı oluşturulamadı"
   },
   "Could not start portable Ollama": {
-    "zh": "无法启动便携 Ollama"
+    "zh": "无法启动便携 Ollama",
+    "tr": "Taşınabilir Ollama başlatılamadı"
   },
   "Could not manage portable Ollama": {
-    "zh": "无法托管便携 Ollama"
+    "zh": "无法托管便携 Ollama",
+    "tr": "Taşınabilir Ollama yönetilemedi"
   },
   "Portable Ollama failed to start. Check the local log.": {
-    "zh": "便携 Ollama 启动失败，请查看本地日志"
+    "zh": "便携 Ollama 启动失败，请查看本地日志",
+    "tr": "Taşınabilir Ollama başlatılamadı. Yerel günlüğü kontrol edin."
   },
   "The CTranslate2 runtime is missing": {
-    "zh": "缺少 CTranslate2 运行环境"
+    "zh": "缺少 CTranslate2 运行环境",
+    "tr": "CTranslate2 çalışma ortamı eksik"
   },
   "Unable to check CTranslate2 dependencies.": {
-    "zh": "无法检查 CTranslate2 依赖"
+    "zh": "无法检查 CTranslate2 依赖",
+    "tr": "CTranslate2 bağımlılıkları denetlenemiyor."
   },
   "CTranslate2 native component could not start; reinstall the complete package": {
-    "zh": "CTranslate2 原生组件无法启动，请重新安装完整包"
+    "zh": "CTranslate2 原生组件无法启动，请重新安装完整包",
+    "tr": "CTranslate2 yerel bileşeni başlatılamadı; tam paketi yeniden kurun"
   },
   "CTranslate2 dependency check timed out. Check the runtime and retry.": {
-    "zh": "CTranslate2 依赖检查超时；请检查运行环境后重试"
+    "zh": "CTranslate2 依赖检查超时；请检查运行环境后重试",
+    "tr": "CTranslate2 bağımlılık denetimi zaman aşımına uğradı. Çalışma ortamını kontrol edip yeniden deneyin."
   },
   "Failed to initialize UI drawing": {
-    "zh": "无法初始化界面绘图"
+    "zh": "无法初始化界面绘图",
+    "tr": "Arayüz çizimi başlatılamadı"
   },
   "Failed to load system text control": {
-    "zh": "无法加载系统文字控件"
+    "zh": "无法加载系统文字控件",
+    "tr": "Sistem metin denetimi yüklenemedi"
   },
   "Failed to create UI control": {
-    "zh": "无法创建界面控件"
+    "zh": "无法创建界面控件",
+    "tr": "Arayüz denetimi oluşturulamadı"
   },
   "Could not load the BianLingo icon": {
-    "zh": "无法加载 BianLingo 图标"
+    "zh": "无法加载 BianLingo 图标",
+    "tr": "BianLingo simgesi yüklenemedi"
   },
   "Failed to create UI color scheme": {
-    "zh": "无法创建界面配色"
+    "zh": "无法创建界面配色",
+    "tr": "Arayüz renk şeması oluşturulamadı"
   },
   "Enter an integer within the range": {
-    "zh": "请填写范围内的整数"
+    "zh": "请填写范围内的整数",
+    "tr": "İzin verilen aralıkta bir tam sayı girin"
   },
   "Value out of allowed range": {
-    "zh": "数值超出允许范围"
+    "zh": "数值超出允许范围",
+    "tr": "Değer izin verilen aralığın dışında"
   },
   "Select a UI color scheme": {
-    "zh": "请选择界面配色"
+    "zh": "请选择界面配色",
+    "tr": "Arayüz renk şeması seçin"
   },
   "Select a design style": {
-    "zh": "请选择设计风格"
+    "zh": "请选择设计风格",
+    "tr": "Tasarım stili seçin"
   },
   "Failed to create background layer": {
-    "zh": "无法创建背景层"
+    "zh": "无法创建背景层",
+    "tr": "Arka plan katmanı oluşturulamadı"
   },
   "Failed to create chat overlay": {
-    "zh": "无法创建聊天浮窗"
+    "zh": "无法创建聊天浮窗",
+    "tr": "Sohbet katmanı oluşturulamadı"
   },
   "Cannot create message click area": {
-    "zh": "无法创建消息点击区域"
+    "zh": "无法创建消息点击区域",
+    "tr": "Mesaj tıklama alanı oluşturulamadı"
   },
   "Failed to create tab hit area": {
-    "zh": "无法创建页签点击区域"
+    "zh": "无法创建页签点击区域",
+    "tr": "Sekme tıklama alanı oluşturulamadı"
   },
   "Failed to create settings button hit area": {
-    "zh": "无法创建设置按钮点击区域"
+    "zh": "无法创建设置按钮点击区域",
+    "tr": "Ayar düğmesinin tıklama alanı oluşturulamadı"
   },
   "Could not create the window resize region": {
-    "zh": "无法创建窗口缩放区域"
+    "zh": "无法创建窗口缩放区域",
+    "tr": "Pencere yeniden boyutlandırma alanı oluşturulamadı"
   },
   "Failed to create chat font": {
-    "zh": "无法创建聊天字体"
+    "zh": "无法创建聊天字体",
+    "tr": "Sohbet yazı tipi oluşturulamadı"
   },
   "Up to 16 chat tabs": {
-    "zh": "最多16个聊天页签"
+    "zh": "最多16个聊天页签",
+    "tr": "En fazla 16 sohbet sekmesi"
   },
   "Keep at least one chat tab": {
-    "zh": "至少保留一个聊天页签"
+    "zh": "至少保留一个聊天页签",
+    "tr": "En az bir sohbet sekmesi tutun"
   },
   "Run /bl windows in-game first; the receiver will auto-sync and save once complete": {
-    "zh": "请先在游戏执行 /bl windows，接收端收齐后会自动同步并保存"
+    "zh": "请先在游戏执行 /bl windows，接收端收齐后会自动同步并保存",
+    "tr": "Önce oyunda /bl windows yazın; alıcı tamamlandığında otomatik eşitleyip kaydeder"
   },
   "Select a chat translation target language": {
-    "zh": "请选择聊天翻译目标语言"
+    "zh": "请选择聊天翻译目标语言",
+    "tr": "Sohbet çeviri hedef dilini seçin"
   },
   "Invalid channel number format": {
-    "zh": "频道编号格式错误"
+    "zh": "频道编号格式错误",
+    "tr": "Kanal numarası biçimi geçersiz"
   },
   "Select a shortcut": {
-    "zh": "请选择快捷键"
+    "zh": "请选择快捷键",
+    "tr": "Kısayol seçin"
   },
   "Shortcut in use by another program; please choose another": {
-    "zh": "快捷键被其他程序占用，请重新选择"
+    "zh": "快捷键被其他程序占用，请重新选择",
+    "tr": "Kısayol başka programda kullanılıyor; başka bir kısayol seçin"
   },
   "Failed to create output tooltip bubble": {
-    "zh": "无法创建输出提示气泡"
+    "zh": "无法创建输出提示气泡",
+    "tr": "Çıkış ipucu balonu oluşturulamadı"
   },
   "Save the current connection before refreshing the balance": {
-    "zh": "请先保存当前连接后刷新余额"
+    "zh": "请先保存当前连接后刷新余额",
+    "tr": "Bakiyeyi yenilemeden önce geçerli bağlantıyı kaydedin"
   },
   "Could not copy the sync code; retry": {
-    "zh": "无法复制同步码，请重试"
+    "zh": "无法复制同步码，请重试",
+    "tr": "Eşitleme kodu kopyalanamadı; yeniden deneyin"
   },
   "Save the current connection before sending a test request": {
-    "zh": "请先保存当前连接，再发送测试请求"
+    "zh": "请先保存当前连接，再发送测试请求",
+    "tr": "Test isteği göndermeden önce geçerli bağlantıyı kaydedin"
   },
   "Advanced options must contain a valid JSON object": {
-    "zh": "高级选项必须为有效JSON对象"
+    "zh": "高级选项必须为有效JSON对象",
+    "tr": "Gelişmiş seçenekler geçerli JSON nesnesi içermeli"
   },
   "Advanced options must be a JSON object": {
-    "zh": "高级选项必须为JSON对象"
+    "zh": "高级选项必须为JSON对象",
+    "tr": "Gelişmiş seçenekler JSON nesnesi olmalı"
   },
   "Advanced options contain unknown fields": {
-    "zh": "高级选项包含未知字段"
+    "zh": "高级选项包含未知字段",
+    "tr": "Gelişmiş seçeneklerde bilinmeyen alanlar var"
   },
   "Wait for the outgoing translation before querying a level": {
-    "zh": "输出翻译正在处理，请稍后查询等级"
+    "zh": "输出翻译正在处理，请稍后查询等级",
+    "tr": "Seviye sorgulamadan önce gönderilecek çeviriyi bekleyin"
   },
   "Could not copy the level-query command; please retry": {
-    "zh": "无法复制等级查询命令，请重试"
+    "zh": "无法复制等级查询命令，请重试",
+    "tr": "Seviye sorgusu komutu kopyalanamadı; yeniden deneyin"
   },
   "Could not create the message menu": {
-    "zh": "无法创建消息菜单"
+    "zh": "无法创建消息菜单",
+    "tr": "Mesaj menüsü oluşturulamadı"
   },
   "Could not create the blocklist window": {
-    "zh": "无法创建屏蔽名单窗口"
+    "zh": "无法创建屏蔽名单窗口",
+    "tr": "Engel listesi penceresi oluşturulamadı"
   },
   "Could not create the language pack window": {
-    "zh": "无法创建语言包窗口"
+    "zh": "无法创建语言包窗口",
+    "tr": "Dil paketi penceresi oluşturulamadı"
   },
   "Open and show the World of Warcraft window first": {
-    "zh": "请先打开并显示魔兽游戏窗口"
+    "zh": "请先打开并显示魔兽游戏窗口",
+    "tr": "Önce World of Warcraft penceresini açıp görünür yapın"
   },
   "Cannot create OCR region selection window": {
-    "zh": "无法创建OCR区域选择窗口"
+    "zh": "无法创建OCR区域选择窗口",
+    "tr": "OCR alan seçme penceresi oluşturulamadı"
   },
   "Save up to 32 API connections": {
-    "zh": "最多保存32个 API 连接"
+    "zh": "最多保存32个 API 连接",
+    "tr": "En fazla 32 API bağlantısı kaydet"
   },
   "Ollama model name contains characters unsupported by the installer": {
-    "zh": "Ollama 模型名称包含安装流程不支持的字符"
+    "zh": "Ollama 模型名称包含安装流程不支持的字符",
+    "tr": "Ollama model adı kurulumun desteklemediği karakterler içeriyor"
   },
   "Failed to launch Ollama installer window": {
-    "zh": "无法启动 Ollama 安装窗口"
+    "zh": "无法启动 Ollama 安装窗口",
+    "tr": "Ollama kurulum penceresi başlatılamadı"
   },
   "Must be a valid JSON object": {
-    "zh": "必须是有效JSON对象"
+    "zh": "必须是有效JSON对象",
+    "tr": "Geçerli bir JSON nesnesi olmalı"
   },
   "Bubble settings are out of range": {
-    "zh": "提示气泡设置超出范围"
+    "zh": "提示气泡设置超出范围",
+    "tr": "Balon ayarları aralık dışında"
   },
   "The network request could not be executed": {
-    "zh": "网络请求无法执行"
+    "zh": "网络请求无法执行",
+    "tr": "Ağ isteği yürütülemedi"
   },
   "Network request exceeded its total time limit.": {
-    "zh": "网络请求总时长超时"
+    "zh": "网络请求总时长超时",
+    "tr": "Ağ isteği toplam süre sınırını aştı."
   },
   "Sizes exclude Ollama. Apply uses an installed model; Download fetches and applies it on success.": {
-    "zh": "模型体积不含 Ollama 运行环境。应用使用已安装模型；仅点击下载按钮才会下载，成功后应用。"
+    "zh": "模型体积不含 Ollama 运行环境。应用使用已安装模型；仅点击下载按钮才会下载，成功后应用。",
+    "tr": "Boyutlara Ollama dahil değildir. Uygula kurulu modeli kullanır; İndir modeli indirip uygular."
   },
   "API Key (saved; leave blank to keep current)": {
-    "zh": "API Key（已保存，留空保持原密钥）"
+    "zh": "API Key（已保存，留空保持原密钥）",
+    "tr": "API anahtarı (kayıtlı; korumak için boş bırakın)"
   },
   "Ctrl+Alt+F10 unlock hotkey registration failed; use the tray menu": {
-    "zh": "Ctrl+Alt+F10 解锁快捷键注册失败，可使用托盘菜单"
+    "zh": "Ctrl+Alt+F10 解锁快捷键注册失败，可使用托盘菜单",
+    "tr": "Ctrl+Alt+F10 kilit açma kısayolu atanamadı; sistem tepsisi menüsünü kullanın"
   },
   "Ollama and model ready; sending test request…": {
-    "zh": "Ollama 和模型已就绪，正在发送测试请求…"
+    "zh": "Ollama 和模型已就绪，正在发送测试请求…",
+    "tr": "Ollama ve model hazır; test isteği gönderiliyor…"
   },
   "Ollama installation failed:": {
-    "zh": "Ollama 安装失败："
+    "zh": "Ollama 安装失败：",
+    "tr": "Ollama kurulamadı:"
   },
   "Shared scripts cannot identify a language: English and French names can both use Latin letters.": {
-    "zh": "共用文字无法区分具体语言；例如英文和法文昵称都可能使用拉丁字母。"
+    "zh": "共用文字无法区分具体语言；例如英文和法文昵称都可能使用拉丁字母。",
+    "tr": "Ortak alfabe dili belirlemez: İngilizce ve Fransızca adlar Latin harfleri kullanabilir."
   },
   "Balance & Usage (Saved Connection)": {
-    "zh": "余额及用量（已保存连接）"
+    "zh": "余额及用量（已保存连接）",
+    "tr": "Bakiye ve kullanım (kayıtlı bağlantı)"
   },
   "Refresh Failed": {
-    "zh": "刷新失败"
+    "zh": "刷新失败",
+    "tr": "Yenileme başarısız"
   },
   "Refresh failed:": {
-    "zh": "刷新失败："
+    "zh": "刷新失败：",
+    "tr": "Yenilenemedi:"
   },
   "Only recognizes selected chat body; new messages are translated per current API settings, read-only, no replies.": {
-    "zh": "只识别选中的聊天正文；新消息按当前API设置翻译，仅阅读，不支持回复。"
+    "zh": "只识别选中的聊天正文；新消息按当前API设置翻译，仅阅读，不支持回复。",
+    "tr": "Yalnızca seçilen sohbet alanını okur; yeni mesajlar geçerli API ayarlarıyla çevrilir. Salt okunur, yanıt verilemez."
   },
   "Copy failed: clipboard busy, please resubmit translation": {
-    "zh": "复制失败：剪贴板被占用，请重新提交翻译"
+    "zh": "复制失败：剪贴板被占用，请重新提交翻译",
+    "tr": "Kopyalanamadı: pano meşgul, lütfen çeviriyi yeniden gönderin"
   },
   "Install saved language pack": {
-    "zh": "安装已保存的语言包"
+    "zh": "安装已保存的语言包",
+    "tr": "Kayıtlı dil paketini kur"
   },
   "BianLingo failed to start": {
-    "zh": "BianLingo启动失败"
+    "zh": "BianLingo启动失败",
+    "tr": "BianLingo başlatılamadı"
   },
   "API Key not saved": {
-    "zh": "尚未保存 API Key"
+    "zh": "尚未保存 API Key",
+    "tr": "API anahtarı kaydedilmedi"
   },
   "Saved": {
-    "zh": "已保存"
+    "zh": "已保存",
+    "tr": "Kaydedildi"
   },
   "Switched to": {
-    "zh": "已切换到"
+    "zh": "已切换到",
+    "tr": "Geçiş yapıldı:"
   },
   "Copied to clipboard": {
-    "zh": "已复制到剪贴板"
+    "zh": "已复制到剪贴板",
+    "tr": "Panoya kopyalandı"
   },
   "Failed to connect text scrollbar": {
-    "zh": "无法连接文本滚动条"
+    "zh": "无法连接文本滚动条",
+    "tr": "Metin kaydırma çubuğu bağlanamadı"
   },
   "Balance API not configured": {
-    "zh": "未配置余额接口"
+    "zh": "未配置余额接口",
+    "tr": "Bakiye API'si ayarlanmadı"
   },
   "Installing or checking Ollama and models; see the progress window.": {
-    "zh": "正在安装或检查 Ollama 与模型；请查看弹出的进度窗口。"
+    "zh": "正在安装或检查 Ollama 与模型；请查看弹出的进度窗口。",
+    "tr": "Ollama ve modeller kuruluyor veya denetleniyor; ilerleme penceresine bakın."
   },
   "Querying…": {
-    "zh": "正在查询…"
+    "zh": "正在查询…",
+    "tr": "Sorgulanıyor…"
   },
   "Testing current translation connection…": {
-    "zh": "正在测试当前翻译连接…"
+    "zh": "正在测试当前翻译连接…",
+    "tr": "Geçerli çeviri bağlantısı test ediliyor…"
   },
   "Game layout sync failed; original layout kept:": {
-    "zh": "游戏布局同步失败，原布局保留："
+    "zh": "游戏布局同步失败，原布局保留：",
+    "tr": "Oyun düzeni eşitlenemedi; özgün düzen korundu:"
   },
   "UI rendering failed:": {
-    "zh": "界面绘制失败："
+    "zh": "界面绘制失败：",
+    "tr": "Arayüz çizilemedi:"
   },
   "Failed to restore skin preview. Please reopen settings.": {
-    "zh": "皮肤预览恢复失败，请重新打开设置"
+    "zh": "皮肤预览恢复失败，请重新打开设置",
+    "tr": "Görünüm önizlemesi geri yüklenemedi. Ayarları yeniden açın."
   },
   "Failed to restore output shortcut. Please re-save it in settings.": {
-    "zh": "输出快捷键恢复失败，请在设置中重新保存"
+    "zh": "输出快捷键恢复失败，请在设置中重新保存",
+    "tr": "Çıkış kısayolu geri yüklenemedi. Ayarlardan yeniden kaydedin."
   },
   "Select chats to translate to reduce unnecessary requests.": {
-    "zh": "选择需要翻译的聊天，减少无效请求。"
+    "zh": "选择需要翻译的聊天，减少无效请求。",
+    "tr": "Gereksiz istekleri azaltmak için çevrilecek sohbetleri seçin."
   },
   "; recent export cache failed:": {
-    "zh": "；最近导出缓存失败："
+    "zh": "；最近导出缓存失败：",
+    "tr": "; son dışa aktarım önbelleğe alınamadı:"
   },
   "; settings saved, UI refresh failed:": {
-    "zh": "；设置已保存，界面刷新失败："
+    "zh": "；设置已保存，界面刷新失败：",
+    "tr": "; ayarlar kaydedildi, arayüz yenilenemedi:"
   },
   "Level query copied. Paste it in game and press Enter; view the result in game.": {
-    "zh": "等级查询命令已复制；切回游戏粘贴并回车，结果在游戏内查看。"
+    "zh": "等级查询命令已复制；切回游戏粘贴并回车，结果在游戏内查看。",
+    "tr": "Seviye sorgusu kopyalandı. Oyuna yapıştırıp Enter'a basın; sonucu oyunda görün."
   },
   "Installed (verified on use)": {
-    "zh": "已安装（使用时校验）"
+    "zh": "已安装（使用时校验）",
+    "tr": "Kurulu (kullanırken doğrulanır)"
   },
   "Not started. Installed files will be verified and skipped.": {
-    "zh": "尚未开始；已安装文件会校验并跳过。"
+    "zh": "尚未开始；已安装文件会校验并跳过。",
+    "tr": "Başlatılmadı. Kurulu dosyalar doğrulanıp atlanacak."
   },
   "Verifying and preparing language packs…": {
-    "zh": "正在校验和准备语言包…"
+    "zh": "正在校验和准备语言包…",
+    "tr": "Dil paketleri doğrulanıp hazırlanıyor…"
   },
   "Cancelling. Completed files are kept for a later retry.": {
-    "zh": "正在取消；已完成的文件保留，可稍后继续。"
+    "zh": "正在取消；已完成的文件保留，可稍后继续。",
+    "tr": "İptal ediliyor. Tamamlanan dosyalar sonraki deneme için tutulur."
   },
   "Cancelled. Completed files are kept and skipped on retry.": {
-    "zh": "已取消；已完成的文件保留，重新准备会跳过。"
+    "zh": "已取消；已完成的文件保留，重新准备会跳过。",
+    "tr": "İptal edildi. Tamamlanan dosyalar tutulur ve tekrar indirilmez."
   },
   "Language pack preparation failed: ": {
-    "zh": "语言包准备失败："
+    "zh": "语言包准备失败：",
+    "tr": "Dil paketi hazırlanamadı: "
   },
   "Delete saved chat logs": {
-    "zh": "删除已保存的聊天日志"
+    "zh": "删除已保存的聊天日志",
+    "tr": "Kayıtlı sohbet günlüklerini sil"
   },
   "Delete all chat logs? This cannot be undone.": {
-    "zh": "删除全部聊天日志？此操作无法撤销。"
+    "zh": "删除全部聊天日志？此操作无法撤销。",
+    "tr": "Tüm sohbet günlükleri silinsin mi? Bu işlem geri alınamaz."
   },
   "Saved here. Copy the sync code and import it in the addon’s blocklist window.": {
-    "zh": "接收端已保存；复制同步码到游戏的屏蔽名单窗口导入。"
+    "zh": "接收端已保存；复制同步码到游戏的屏蔽名单窗口导入。",
+    "tr": "Buraya kaydedildi. Eşitleme kodunu kopyalayıp eklentinin engel listesine aktarın."
   },
   "Code copied. Paste and import it in /bl blocks to apply in game.": {
-    "zh": "同步码已复制；游戏内 /bl blocks 中粘贴导入后生效。"
+    "zh": "同步码已复制；游戏内 /bl blocks 中粘贴导入后生效。",
+    "tr": "Kod kopyalandı. Oyuna uygulamak için /bl blocks penceresine yapıştırıp içe aktarın."
   },
   "CTranslate2 dependencies failed to load. Install Microsoft Visual C++ v14 x64, then retry.": {
-    "zh": "CTranslate2 依赖无法加载；请安装微软官方 Visual C++ v14 x64 运行库后重试"
+    "zh": "CTranslate2 依赖无法加载；请安装微软官方 Visual C++ v14 x64 运行库后重试",
+    "tr": "CTranslate2 bağımlılıkları yüklenemedi. Microsoft Visual C++ v14 x64 kurup yeniden deneyin."
   },
   "Configuration backup failed. The original will not be overwritten. Check UserData permissions.": {
-    "zh": "设置恢复备份失败，已禁止覆盖原文件；请检查 UserData 写入权限"
+    "zh": "设置恢复备份失败，已禁止覆盖原文件；请检查 UserData 写入权限",
+    "tr": "Yapılandırma yedeklenemedi. Özgün dosyanın üzerine yazılmayacak. UserData izinlerini kontrol edin."
   },
   "Could not read the blocklist; check blocklist.json": {
-    "zh": "屏蔽名单无法读取，请检查 blocklist.json"
+    "zh": "屏蔽名单无法读取，请检查 blocklist.json",
+    "tr": "Engel listesi okunamadı; blocklist.json dosyasını kontrol edin"
   },
   "Invalid appearance settings were repaired": {
-    "zh": "外观设置无效，已单独修复外观"
+    "zh": "外观设置无效，已单独修复外观",
+    "tr": "Geçersiz görünüm ayarları düzeltildi"
   },
   "Could not read the API key; enter it again": {
-    "zh": "API 密钥无法读取，请重新填写"
+    "zh": "API 密钥无法读取，请重新填写",
+    "tr": "API anahtarı okunamadı; yeniden girin"
   },
   "The selected connection is missing; saved connections were retained and an available one was selected": {
-    "zh": "当前连接不存在，已保留连接资料并选择可用连接"
+    "zh": "当前连接不存在，已保留连接资料并选择可用连接",
+    "tr": "Seçili bağlantı eksik; kayıtlı bağlantılar korundu ve kullanılabilir biri seçildi"
   },
   "Could not read saved connections; enter and save the active key again": {
-    "zh": "连接资料无法读取，请重新填写当前连接密钥并保存"
+    "zh": "连接资料无法读取，请重新填写当前连接密钥并保存",
+    "tr": "Kayıtlı bağlantılar okunamadı; etkin anahtarı yeniden girip kaydedin"
   },
   "Some settings were recovered. Original configuration backed up as ": {
-    "zh": "部分设置已恢复；原配置已备份为 "
+    "zh": "部分设置已恢复；原配置已备份为 ",
+    "tr": "Bazı ayarlar kurtarıldı. Özgün yapılandırmanın yedeği: "
   },
   "Skipped": {
-    "zh": "跳过"
+    "zh": "跳过",
+    "tr": "Atlandı"
   },
   "Application exit": {
-    "zh": "客户端退出"
+    "zh": "客户端退出",
+    "tr": "Uygulamadan çıkış"
   },
   "Settings changed": {
-    "zh": "设置已更改"
+    "zh": "设置已更改",
+    "tr": "Ayarlar değişti"
   },
   "Settings changed; submit the output translation again": {
-    "zh": "设置已更改，请重新提交输出翻译"
+    "zh": "设置已更改，请重新提交输出翻译",
+    "tr": "Ayarlar değişti; çıkış çevirisini yeniden gönderin"
   },
   "Player blocked": {
-    "zh": "玩家已屏蔽"
+    "zh": "玩家已屏蔽",
+    "tr": "Oyuncu engellendi"
   },
   "Channel or translation filter": {
-    "zh": "频道或翻译过滤"
+    "zh": "频道或翻译过滤",
+    "tr": "Kanal veya çeviri filtresi"
   },
   "The translation queue is full; the new message was skipped": {
-    "zh": "翻译队列已满，已跳过新消息"
+    "zh": "翻译队列已满，已跳过新消息",
+    "tr": "Çeviri kuyruğu dolu; yeni mesaj atlandı"
   },
   "Send translation": {
-    "zh": "输出翻译"
+    "zh": "输出翻译",
+    "tr": "Çeviriyi gönder"
   },
   "OCR-only mode: game window found": {
-    "zh": "纯OCR模式：游戏窗口已找到"
+    "zh": "纯OCR模式：游戏窗口已找到",
+    "tr": "Yalnızca OCR: oyun penceresi bulundu"
   },
   "OCR-only mode: waiting for the game window": {
-    "zh": "纯OCR模式：等待游戏窗口"
+    "zh": "纯OCR模式：等待游戏窗口",
+    "tr": "Yalnızca OCR: oyun penceresi bekleniyor"
   },
   "Idle marker found; waiting for messages": {
-    "zh": "空闲标记已识别，等待消息"
+    "zh": "空闲标记已识别，等待消息",
+    "tr": "Boşta durum işareti bulundu; mesajlar bekleniyor"
   },
   "Pixel bridge connected": {
-    "zh": "数据条已连接"
+    "zh": "数据条已连接",
+    "tr": "Piksel köprüsü bağlandı"
   },
   "Waiting for the game pixel bridge": {
-    "zh": "等待游戏数据条"
+    "zh": "等待游戏数据条",
+    "tr": "Oyunun piksel köprüsü bekleniyor"
   },
   "Compact matrix verification keeps failing; switch to Native mode. HDR or color conversion may affect luminance levels.": {
-    "zh": "小矩阵校验持续失败：请切回原生模式；HDR或色彩转换可能影响色阶。"
+    "zh": "小矩阵校验持续失败：请切回原生模式；HDR或色彩转换可能影响色阶。",
+    "tr": "Kompakt matris doğrulaması sürekli başarısız; Native moda geçin. HDR veya renk dönüşümü parlaklık düzeylerini etkileyebilir."
   },
   "Pixel capture recovered": {
-    "zh": "像素数据读取已恢复"
+    "zh": "像素数据读取已恢复",
+    "tr": "Piksel yakalama düzeldi"
   },
   "Invalid game chat layout: ": {
-    "zh": "游戏聊天配置无效："
+    "zh": "游戏聊天配置无效：",
+    "tr": "Oyun sohbet düzeni geçersiz: "
   },
   "Game pixel bridge connected": {
-    "zh": "游戏数据条已连接"
+    "zh": "游戏数据条已连接",
+    "tr": "Oyun piksel köprüsü bağlandı"
   },
   "Capture: ": {
-    "zh": "画面接收："
+    "zh": "画面接收：",
+    "tr": "Yakalama: "
   },
   "Could not start capture: ": {
-    "zh": "画面接收无法启动："
+    "zh": "画面接收无法启动：",
+    "tr": "Yakalama başlatılamadı: "
   },
   "Connection test passed; the selected model responded": {
-    "zh": "连接测试成功，当前模型可以响应"
+    "zh": "连接测试成功，当前模型可以响应",
+    "tr": "Bağlantı testi başarılı; seçilen model yanıt verdi"
   },
   "Translation completed": {
-    "zh": "翻译完成"
+    "zh": "翻译完成",
+    "tr": "Çeviri tamamlandı"
   },
   "Failed": {
-    "zh": "失败"
+    "zh": "失败",
+    "tr": "Başarısız"
   },
   "Token usage could not be saved; this request result is still available": {
-    "zh": "Token用量暂时无法保存；本次请求结果仍可使用"
+    "zh": "Token用量暂时无法保存；本次请求结果仍可使用",
+    "tr": "Token kullanımı kaydedilemedi; bu isteğin sonucu hâlâ kullanılabilir"
   },
   "Target-script name; translation skipped": {
-    "zh": "目标语言昵称，未请求翻译"
+    "zh": "目标语言昵称，未请求翻译",
+    "tr": "Ad hedef dilin alfabesinde; çeviri atlandı"
   },
   "Original": {
-    "zh": "原文"
+    "zh": "原文",
+    "tr": "Özgün"
   },
   "Glossary": {
-    "zh": "词库"
+    "zh": "词库",
+    "tr": "Terim sözlüğü"
   },
   "Cache": {
-    "zh": "缓存"
+    "zh": "缓存",
+    "tr": "Önbellek"
   },
   "Local Ollama": {
-    "zh": "本地 Ollama"
+    "zh": "本地 Ollama",
+    "tr": "Yerel Ollama"
   },
   "Local Bergamot": {
-    "zh": "本地 Bergamot"
+    "zh": "本地 Bergamot",
+    "tr": "Yerel Bergamot"
   },
   "Local CTranslate2": {
-    "zh": "本地 CTranslate2"
+    "zh": "本地 CTranslate2",
+    "tr": "Yerel CTranslate2"
   },
   "Waiting for the game window to preview local OCR…": {
-    "zh": "等待游戏窗口，准备本地OCR预览…"
+    "zh": "等待游戏窗口，准备本地OCR预览…",
+    "tr": "Yerel OCR önizlemesi için oyun penceresi bekleniyor…"
   },
   "OCR preview timed out; check the game window and selected region": {
-    "zh": "OCR预览超时：请确认游戏窗口可见及选区有效"
+    "zh": "OCR预览超时：请确认游戏窗口可见及选区有效",
+    "tr": "OCR önizlemesi zaman aşımına uğradı; oyun penceresini ve seçilen alanı kontrol edin"
   },
   "OCR-only mode is idle; enable automatic translation": {
-    "zh": "纯OCR模式待命：请开启自动翻译"
+    "zh": "纯OCR模式待命：请开启自动翻译",
+    "tr": "Yalnızca OCR modu boşta; otomatik çeviriyi açın"
   },
   "OCR fallback is idle; chat is readable": {
-    "zh": "OCR备用待命：聊天可读"
+    "zh": "OCR备用待命：聊天可读",
+    "tr": "OCR yedek okuma boşta; sohbet okunabilir"
   },
   "OCR fallback is idle; waiting for the addon restriction status": {
-    "zh": "OCR备用待命：等待插件受限状态"
+    "zh": "OCR备用待命：等待插件受限状态",
+    "tr": "OCR yedek okuma boşta; eklentinin kısıtlama durumu bekleniyor"
   },
   "OCR fallback is disabled": {
-    "zh": "OCR备用未启用"
+    "zh": "OCR备用未启用",
+    "tr": "OCR yedek okuma kapalı"
   },
   "Installing selected OCR language data…": {
-    "zh": "正在安装所选OCR语言包…"
+    "zh": "正在安装所选OCR语言包…",
+    "tr": "Seçilen OCR dil verisi kuruluyor…"
   },
   "OCR language data installed; recognition can be tested": {
-    "zh": "OCR语言包已安装，可测试识别"
+    "zh": "OCR语言包已安装，可测试识别",
+    "tr": "OCR dil verisi kuruldu; tanıma test edilebilir"
   },
   "OCR language installation failed; check the network and retry. Unverified models will not load.": {
-    "zh": "OCR语言包安装失败：检查网络后重试；未通过校验的模型不会加载"
+    "zh": "OCR语言包安装失败：检查网络后重试；未通过校验的模型不会加载",
+    "tr": "OCR dili kurulamadı; ağı kontrol edip yeniden deneyin. Doğrulanmamış modeller yüklenmez."
   },
   "No text recognized": {
-    "zh": "未识别到文字"
+    "zh": "未识别到文字",
+    "tr": "Metin tanınmadı"
   },
   "Local OCR preview completed without an API request in ": {
-    "zh": "本地OCR预览完成（不请求API），耗时"
+    "zh": "本地OCR预览完成（不请求API），耗时",
+    "tr": "API isteği olmadan yerel OCR önizlemesi tamamlandı, süre: "
   },
   " ms": {
-    "zh": "毫秒"
+    "zh": "毫秒",
+    "tr": " ms"
   },
   "OCR-only recognition · ": {
-    "zh": "纯OCR识别中 · "
+    "zh": "纯OCR识别中 · ",
+    "tr": "Yalnızca OCR tanıma · "
   },
   "Chat is restricted; OCR fallback recognition · ": {
-    "zh": "聊天正文受限，OCR备用识别中 · "
+    "zh": "聊天正文受限，OCR备用识别中 · ",
+    "tr": "Sohbet kısıtlı; OCR yedek tanıma · "
   },
   " ms · new messages: ": {
-    "zh": "毫秒 · 本次新增"
+    "zh": "毫秒 · 本次新增",
+    "tr": " ms · yeni mesajlar: "
   },
   " messages": {
-    "zh": "条"
+    "zh": "条",
+    "tr": " mesaj"
   },
   "OCR paused: ": {
-    "zh": "OCR暂停："
+    "zh": "OCR暂停：",
+    "tr": "OCR duraklatıldı: "
   },
   "OCR paused: system window capture is unavailable or the HDR image could not be read": {
-    "zh": "OCR暂停：系统窗口捕获不可用，或HDR画面无法读取"
+    "zh": "OCR暂停：系统窗口捕获不可用，或HDR画面无法读取",
+    "tr": "OCR duraklatıldı: sistem pencere yakalaması kullanılamıyor veya HDR görüntüsü okunamadı"
   },
   "Chat [OCR · first observed]": {
-    "zh": "聊天【OCR·首次观察时间】"
+    "zh": "聊天【OCR·首次观察时间】",
+    "tr": "Sohbet [OCR · ilk gözlem]"
   },
   "Chat": {
-    "zh": "聊天"
+    "zh": "聊天",
+    "tr": "Sohbet"
   },
   " [Replay] batch=": {
-    "zh": " 【补发】batch="
+    "zh": " 【补发】batch=",
+    "tr": " [Tekrar] parti="
   },
   "Chat log started; output translations do not mean chat was sent to the game": {
-    "zh": "客户端日志开始（输出翻译不代表已发送到游戏）"
+    "zh": "客户端日志开始（输出翻译不代表已发送到游戏）",
+    "tr": "Sohbet günlüğü başlatıldı; çıkış çevirileri mesajın oyuna gönderildiği anlamına gelmez"
   },
   "Chat log ended": {
-    "zh": "客户端日志结束"
+    "zh": "客户端日志结束",
+    "tr": "Sohbet günlüğü sonlandı"
   },
   "The chat log queue is full; some entries were not written": {
-    "zh": "聊天日志队列已满，部分记录未写入"
+    "zh": "聊天日志队列已满，部分记录未写入",
+    "tr": "Sohbet günlük kuyruğu dolu; bazı kayıtlar yazılmadı"
   },
   " original_time=": {
-    "zh": " 原始时间="
+    "zh": " 原始时间=",
+    "tr": " özgün_zaman="
   },
   " received_time=": {
-    "zh": " 接收时间="
+    "zh": " 接收时间=",
+    "tr": " alım_zamanı="
   },
   " channel=": {
-    "zh": " 频道="
+    "zh": " 频道=",
+    "tr": " kanal="
   },
   " player=": {
-    "zh": " 玩家="
+    "zh": " 玩家=",
+    "tr": " oyuncu="
   },
   " original=": {
-    "zh": " 原文="
+    "zh": " 原文=",
+    "tr": " özgün="
   },
   " outcome=": {
-    "zh": " 处理="
+    "zh": " 处理=",
+    "tr": " sonuç_türü="
   },
   " result=": {
-    "zh": " 结果="
+    "zh": " 结果=",
+    "tr": " sonuç="
   },
   "Check log directory permissions and free disk space": {
-    "zh": "请检查日志目录权限和磁盘空间"
+    "zh": "请检查日志目录权限和磁盘空间",
+    "tr": "Günlük klasörü izinlerini ve boş disk alanını kontrol edin"
   },
   "Chat log write failed: ": {
-    "zh": "聊天日志写入失败："
+    "zh": "聊天日志写入失败：",
+    "tr": "Sohbet günlüğü yazılamadı: "
   },
   "English": {
-    "zh": "英语"
+    "zh": "英语",
+    "tr": "İngilizce"
   },
   "Korean": {
-    "zh": "韩语"
+    "zh": "韩语",
+    "tr": "Korece"
   },
   "Russian": {
-    "zh": "俄语"
+    "zh": "俄语",
+    "tr": "Rusça"
   },
   "German": {
-    "zh": "德语"
+    "zh": "德语",
+    "tr": "Almanca"
   },
   "French": {
-    "zh": "法语"
+    "zh": "法语",
+    "tr": "Fransızca"
   },
   "Spanish": {
-    "zh": "西班牙语"
+    "zh": "西班牙语",
+    "tr": "İspanyolca"
   },
   "Brazilian Portuguese": {
-    "zh": "巴西葡语"
+    "zh": "巴西葡语",
+    "tr": "Brezilya Portekizcesi"
   },
   "Japanese": {
-    "zh": "日语"
+    "zh": "日语",
+    "tr": "Japonca"
   },
   "Italian": {
-    "zh": "意大利语"
+    "zh": "意大利语",
+    "tr": "İtalyanca"
   },
   "Chinese": {
-    "zh": "中文"
+    "zh": "中文",
+    "tr": "Çince"
   },
   "Translating…": {
-    "zh": "翻译中…"
+    "zh": "翻译中…",
+    "tr": "Çevriliyor…"
   },
   "Translated": {
-    "zh": "翻译完毕"
+    "zh": "翻译完毕",
+    "tr": "Çevrildi"
   },
   "Local Ollama is not running or the model response timed out": {
-    "zh": "本地 Ollama 未运行或模型响应超时"
+    "zh": "本地 Ollama 未运行或模型响应超时",
+    "tr": "Yerel Ollama çalışmıyor veya model yanıtı zaman aşımına uğradı"
   },
   "The API connection failed, the certificate is invalid or the request timed out": {
-    "zh": "API 连接失败、证书无效或请求超时"
+    "zh": "API 连接失败、证书无效或请求超时",
+    "tr": "API bağlantısı başarısız, sertifika geçersiz veya istek zaman aşımına uğradı"
   },
   "Invalid key": {
-    "zh": "密钥无效"
+    "zh": "密钥无效",
+    "tr": "Anahtar geçersiz"
   },
   "Insufficient balance": {
-    "zh": "余额不足"
+    "zh": "余额不足",
+    "tr": "Bakiye yetersiz"
   },
   "Rate limit reached": {
-    "zh": "请求频率受限"
+    "zh": "请求频率受限",
+    "tr": "İstek sınırına ulaşıldı"
   },
   "Service error": {
-    "zh": "服务错误"
+    "zh": "服务错误",
+    "tr": "Hizmet hatası"
   },
   "Unsafe model redirect blocked": {
-    "zh": "模型禁止不安全跳转"
+    "zh": "模型禁止不安全跳转",
+    "tr": "Güvenli olmayan model yönlendirmesi engellendi"
   },
   "Model HTTP error or response too large": {
-    "zh": "模型 HTTP 错误或响应过大"
+    "zh": "模型 HTTP 错误或响应过大",
+    "tr": "Model HTTP hatası veya yanıt çok büyük"
   },
   "Could not save the model file": {
     "zh": "模型文件保存失败",
     "aliases": [
       "无法保存模型文件"
-    ]
+    ],
+    "tr": "Model dosyası kaydedilemedi"
   },
   "The model connection failed, the certificate is invalid or the download was interrupted": {
-    "zh": "模型连接失败、证书无效或下载中断"
+    "zh": "模型连接失败、证书无效或下载中断",
+    "tr": "Model bağlantısı başarısız, sertifika geçersiz veya indirme kesildi"
   },
   "Model download timed out": {
-    "zh": "模型下载超时"
+    "zh": "模型下载超时",
+    "tr": "Model indirmesi zaman aşımına uğradı"
   },
   "The model connection timed out or certificate verification failed": {
-    "zh": "模型连接超时或证书校验失败"
+    "zh": "模型连接超时或证书校验失败",
+    "tr": "Model bağlantısı zaman aşımına uğradı veya sertifika doğrulanamadı"
   },
   "Replay batch ": {
-    "zh": "补发批次 "
+    "zh": "补发批次 ",
+    "tr": "Tekrar partisi "
   },
   ": new ": {
-    "zh": "：新增 "
+    "zh": "：新增 ",
+    "tr": ": yeni "
   },
   ", already received ": {
-    "zh": "，已收到 "
+    "zh": "，已收到 ",
+    "tr": ", zaten alınmış "
   },
   ", incomplete ": {
-    "zh": "，未完整接收 "
+    "zh": "，未完整接收 ",
+    "tr": ", eksik "
   },
   "Invalid API URL": {
-    "zh": "API 地址格式错误"
+    "zh": "API 地址格式错误",
+    "tr": "API URL'si geçersiz"
   },
   "API URLs must use HTTPS": {
-    "zh": "API 地址必须使用 HTTPS"
+    "zh": "API 地址必须使用 HTTPS",
+    "tr": "API URL'leri HTTPS kullanmalı"
   },
   "API URLs must use HTTPS without embedded credentials": {
-    "zh": "API 地址必须为不含账号密码的 HTTPS 地址"
+    "zh": "API 地址必须为不含账号密码的 HTTPS 地址",
+    "tr": "API URL'leri HTTPS kullanmalı ve kimlik bilgisi içermemeli"
   },
   "Headers must be a JSON object with at most 32 entries": {
-    "zh": "请求头必须为最多32项的JSON对象"
+    "zh": "请求头必须为最多32项的JSON对象",
+    "tr": "Üstbilgiler en fazla 32 kayıt içeren JSON nesnesi olmalı"
   },
   "Invalid custom header format": {
-    "zh": "自定义请求头格式错误"
+    "zh": "自定义请求头格式错误",
+    "tr": "Özel üstbilgi biçimi geçersiz"
   },
   "Transport-managed HTTP headers cannot be overridden": {
-    "zh": "不能覆盖HTTP传输管理的请求头"
+    "zh": "不能覆盖HTTP传输管理的请求头",
+    "tr": "Aktarımın yönettiği HTTP üstbilgileri değiştirilemez"
   },
   "Between 1 and 35 connections are required": {
-    "zh": "连接数量必须为1–35个"
+    "zh": "连接数量必须为1–35个",
+    "tr": "1–35 bağlantı gerekli"
   },
   "Invalid connection format": {
-    "zh": "连接格式错误"
+    "zh": "连接格式错误",
+    "tr": "Bağlantı biçimi geçersiz"
   },
   "Invalid connection name or ID": {
-    "zh": "连接名称或标识格式错误"
+    "zh": "连接名称或标识格式错误",
+    "tr": "Bağlantı adı veya kimliği geçersiz"
   },
   "Invalid or duplicate connection ID": {
-    "zh": "连接标识重复或无效"
+    "zh": "连接标识重复或无效",
+    "tr": "Bağlantı kimliği geçersiz veya yinelenmiş"
   },
   "Local translation connection URLs cannot be changed": {
-    "zh": "本地翻译连接地址不能修改"
+    "zh": "本地翻译连接地址不能修改",
+    "tr": "Yerel çeviri bağlantılarının URL'leri değiştirilemez"
   },
   "Invalid full-URL option": {
-    "zh": "完整URL选项格式错误"
+    "zh": "完整URL选项格式错误",
+    "tr": "Tam URL seçeneği geçersiz"
   },
   "Base URLs cannot include a query; enable Full request URL": {
-    "zh": "基础地址不能包含查询参数，请启用完整请求URL"
+    "zh": "基础地址不能包含查询参数，请启用完整请求URL",
+    "tr": "Temel URL sorgu içeremez; Tam istek URL'sini açın"
   },
   "The model name cannot be empty or contain control characters": {
-    "zh": "模型名称不能为空或包含控制字符"
+    "zh": "模型名称不能为空或包含控制字符",
+    "tr": "Model adı boş olamaz ve denetim karakteri içeremez"
   },
   "Unknown request protocol": {
-    "zh": "未知接口协议"
+    "zh": "未知接口协议",
+    "tr": "Bilinmeyen istek protokolü"
   },
   "Unknown authentication method": {
-    "zh": "未知鉴权方式"
+    "zh": "未知鉴权方式",
+    "tr": "Bilinmeyen kimlik doğrulama yöntemi"
   },
   "Local translation connections cannot contain keys, headers or cloud options": {
-    "zh": "本地翻译连接不能包含密钥、请求头或云端配置"
+    "zh": "本地翻译连接不能包含密钥、请求头或云端配置",
+    "tr": "Yerel çeviri bağlantıları anahtar, üstbilgi veya bulut seçeneği içeremez"
   },
   "Bergamot models are managed by the local component": {
-    "zh": "Bergamot 模型由本地组件固定提供"
+    "zh": "Bergamot 模型由本地组件固定提供",
+    "tr": "Bergamot modellerini yerel bileşen yönetir"
   },
   "CTranslate2 models are managed by the optional component": {
-    "zh": "CTranslate2 模型由可选组件固定提供"
+    "zh": "CTranslate2 模型由可选组件固定提供",
+    "tr": "CTranslate2 modellerini isteğe bağlı bileşen yönetir"
   },
   "Extra parameters must be a JSON object of at most 64 KiB": {
-    "zh": "额外参数必须为JSON对象，且不超过64KiB"
+    "zh": "额外参数必须为JSON对象，且不超过64KiB",
+    "tr": "Ek parametreler en fazla 64 KiB boyutlu JSON nesnesi olmalı"
   },
   "Extra parameters cannot replace the model, input or streaming mode": {
-    "zh": "额外参数不能覆盖模型、译文输入或流式模式"
+    "zh": "额外参数不能覆盖模型、译文输入或流式模式",
+    "tr": "Ek parametreler model, girdi veya akış modunu değiştiremez"
   },
   "Balance settings must be a JSON object": {
-    "zh": "余额配置必须为JSON对象"
+    "zh": "余额配置必须为JSON对象",
+    "tr": "Bakiye ayarları JSON nesnesi olmalı"
   },
   "Unknown balance API type": {
-    "zh": "未知余额接口类型"
+    "zh": "未知余额接口类型",
+    "tr": "Bilinmeyen bakiye API türü"
   },
   "Invalid balance amount path or currency": {
-    "zh": "余额金额路径或币种格式错误"
+    "zh": "余额金额路径或币种格式错误",
+    "tr": "Bakiye tutarı yolu veya para birimi geçersiz"
   },
   "Currency must be three uppercase letters, such as USD or CNY": {
-    "zh": "币种需为CNY、USD等三个大写字母"
+    "zh": "币种需为CNY、USD等三个大写字母",
+    "tr": "Para birimi USD veya CNY gibi üç büyük harf olmalı"
   },
   "Encrypted connection data is too large": {
-    "zh": "加密连接资料过大"
+    "zh": "加密连接资料过大",
+    "tr": "Şifreli bağlantı verisi çok büyük"
   },
   "Invalid connection data version": {
-    "zh": "连接资料版本无效"
+    "zh": "连接资料版本无效",
+    "tr": "Bağlantı verisi sürümü geçersiz"
   },
   "No balance API is configured; add one in advanced settings": {
-    "zh": "当前连接未配置余额接口，可在高级设置中添加"
+    "zh": "当前连接未配置余额接口，可在高级设置中添加",
+    "tr": "Bakiye API'si ayarlanmamış; gelişmiş ayarlardan ekleyin"
   },
   "The local model returned an incomplete translation; try shorter text or a larger model": {
-    "zh": "本地模型未返回完整译文，请换用更短消息或更大模型"
+    "zh": "本地模型未返回完整译文，请换用更短消息或更大模型",
+    "tr": "Yerel model eksik çeviri döndürdü; daha kısa metin veya büyük model deneyin"
   },
   "The model returned an incomplete translation; check the output limit or parameters": {
-    "zh": "AI 未返回完整译文，请检查输出上限或模型参数"
+    "zh": "AI 未返回完整译文，请检查输出上限或模型参数",
+    "tr": "Model eksik çeviri döndürdü; çıkış sınırını veya parametreleri kontrol edin"
   },
   "The model returned incomplete text or the provider blocked it": {
-    "zh": "AI 未返回完整译文或内容被服务商拦截"
+    "zh": "AI 未返回完整译文或内容被服务商拦截",
+    "tr": "Model eksik metin döndürdü veya sağlayıcı engelledi"
   },
   "The model returned no translation; check the protocol, model or thinking options": {
-    "zh": "AI 未返回译文，请检查协议、模型或思考参数"
+    "zh": "AI 未返回译文，请检查协议、模型或思考参数",
+    "tr": "Model çeviri döndürmedi; protokol, model veya düşünme seçeneklerini kontrol edin"
   },
   "The response does not match the selected protocol": {
-    "zh": "接口响应格式与所选协议不匹配"
+    "zh": "接口响应格式与所选协议不匹配",
+    "tr": "Yanıt seçilen protokolle eşleşmiyor"
   },
   "Only the first 64 community skins are loaded": {
-    "zh": "仅加载前64个社区皮肤"
+    "zh": "仅加载前64个社区皮肤",
+    "tr": "Yalnızca ilk 64 topluluk görünümü yüklenir"
   },
   "Could not scan the skin directory: ": {
-    "zh": "无法扫描皮肤目录："
+    "zh": "无法扫描皮肤目录：",
+    "tr": "Görünüm klasörü taranamadı: "
   },
   "Could not load the skin; a built-in appearance was selected: ": {
-    "zh": "皮肤加载失败，已回退内置外观："
+    "zh": "皮肤加载失败，已回退内置外观：",
+    "tr": "Görünüm yüklenemedi; yerleşik görünüm seçildi: "
   },
   "The API connection failed or the request timed out": {
-    "zh": "API 连接失败或请求超时"
+    "zh": "API 连接失败或请求超时",
+    "tr": "API bağlantısı başarısız veya istek zaman aşımına uğradı"
   },
   "Invalid Keychain key": {
-    "zh": "钥匙串密钥无效"
+    "zh": "钥匙串密钥无效",
+    "tr": "Keychain anahtarı geçersiz"
   },
   "Could not access the system Keychain": {
-    "zh": "无法访问系统钥匙串"
+    "zh": "无法访问系统钥匙串",
+    "tr": "Sistem Keychain'ine erişilemedi"
   },
   "Could not save the system Keychain key": {
-    "zh": "无法保存系统钥匙串密钥"
+    "zh": "无法保存系统钥匙串密钥",
+    "tr": "Sistem Keychain anahtarı kaydedilemedi"
   },
   "Could not decrypt local credentials": {
-    "zh": "本机凭据解密失败"
+    "zh": "本机凭据解密失败",
+    "tr": "Yerel kimlik bilgilerinin şifresi çözülemedi"
   },
   "Local credential verification failed": {
-    "zh": "本机凭据校验失败"
+    "zh": "本机凭据校验失败",
+    "tr": "Yerel kimlik bilgileri doğrulanamadı"
   },
   "Could not encrypt local credentials": {
-    "zh": "本机凭据加密失败"
+    "zh": "本机凭据加密失败",
+    "tr": "Yerel kimlik bilgileri şifrelenemedi"
   },
   "Could not identify this Mac": {
-    "zh": "无法识别当前 Mac"
+    "zh": "无法识别当前 Mac",
+    "tr": "Bu Mac tanımlanamadı"
   },
   "Could not read the Mac device identifier": {
-    "zh": "无法读取 Mac 设备标识"
+    "zh": "无法读取 Mac 设备标识",
+    "tr": "Mac cihaz kimliği okunamadı"
   },
   "Invalid Mac device identifier": {
-    "zh": "Mac 设备标识无效"
+    "zh": "Mac 设备标识无效",
+    "tr": "Mac cihaz kimliği geçersiz"
   },
   "Screen capture setup timed out": {
-    "zh": "屏幕录制配置超时"
+    "zh": "屏幕录制配置超时",
+    "tr": "Ekran yakalama kurulumu zaman aşımına uğradı"
   },
   "Allow screen recording in system settings, then restart BianLingo": {
-    "zh": "请在系统设置中允许屏幕录制，然后重新启动翻译器"
+    "zh": "请在系统设置中允许屏幕录制，然后重新启动翻译器",
+    "tr": "Sistem ayarlarından ekran kaydına izin verip BianLingo'yu yeniden başlatın"
   },
   "The display layout changed; restart BianLingo": {
-    "zh": "屏幕布局已变化，请重启翻译器"
+    "zh": "屏幕布局已变化，请重启翻译器",
+    "tr": "Ekran düzeni değişti; BianLingo'yu yeniden başlatın"
   },
   "Could not create the screen capture stream": {
-    "zh": "无法建立屏幕录制流"
+    "zh": "无法建立屏幕录制流",
+    "tr": "Ekran yakalama akışı oluşturulamadı"
   },
   "No valid screen capture frame is available": {
-    "zh": "屏幕录制尚无有效帧"
+    "zh": "屏幕录制尚无有效帧",
+    "tr": "Geçerli ekran yakalama karesi yok"
   },
   "Run /bl windows in game; the complete layout will be synchronized and saved automatically": {
-    "zh": "请先在游戏执行 /bl windows，收齐后会自动同步保存"
+    "zh": "请先在游戏执行 /bl windows，收齐后会自动同步保存",
+    "tr": "Oyunda /bl windows yazın; tam düzen otomatik eşitlenip kaydedilecek"
   },
   "Skin imported; save settings to keep it": {
-    "zh": "皮肤已导入，保存设置后生效"
+    "zh": "皮肤已导入，保存设置后生效",
+    "tr": "Görünüm içe aktarıldı; korumak için ayarları kaydedin"
   },
   "Skin exported": {
-    "zh": "皮肤已导出"
+    "zh": "皮肤已导出",
+    "tr": "Görünüm dışa aktarıldı"
   },
   "Skins reloaded; save settings to keep the selection": {
-    "zh": "皮肤已重新加载，保存后生效"
+    "zh": "皮肤已重新加载，保存后生效",
+    "tr": "Görünümler yeniden yüklendi; seçimi korumak için ayarları kaydedin"
   },
   "The shortcut is in use; choose another": {
-    "zh": "快捷键被占用，请重新选择"
+    "zh": "快捷键被占用，请重新选择",
+    "tr": "Kısayol kullanımda; başka birini seçin"
   },
   "Default output prompts restored; save settings to apply": {
-    "zh": "已填入两种风格默认提示词，点击保存设置后生效"
+    "zh": "已填入两种风格默认提示词，点击保存设置后生效",
+    "tr": "Varsayılan çıkış istemleri geri yüklendi; uygulamak için ayarları kaydedin"
   },
   "Connection selection changed; save settings to apply": {
-    "zh": "连接选择已修改，保存设置后生效"
+    "zh": "连接选择已修改，保存设置后生效",
+    "tr": "Bağlantı seçimi değişti; uygulamak için ayarları kaydedin"
   },
   "At most 32 connections can be saved": {
-    "zh": "最多保存32个连接"
+    "zh": "最多保存32个连接",
+    "tr": "En fazla 32 bağlantı kaydedilebilir"
   },
   "Keep at least one connection": {
-    "zh": "至少保留一个连接"
+    "zh": "至少保留一个连接",
+    "tr": "En az bir bağlantı tutun"
   },
   "Sending a short connection test…": {
-    "zh": "正在发送一条简短测试请求…"
+    "zh": "正在发送一条简短测试请求…",
+    "tr": "Kısa bağlantı testi gönderiliyor…"
   },
   "Advanced options added to the draft; save settings to apply": {
-    "zh": "高级选项已应用到草稿，保存设置后生效"
+    "zh": "高级选项已应用到草稿，保存设置后生效",
+    "tr": "Gelişmiş seçenekler taslağa eklendi; uygulamak için ayarları kaydedin"
   },
   "The model was downloaded, but settings could not be saved: ": {
-    "zh": "模型已下载，但配置保存失败："
+    "zh": "模型已下载，但配置保存失败：",
+    "tr": "Model indirildi ancak ayarlar kaydedilemedi: "
   },
   "Reply ": {
-    "zh": "回复 "
+    "zh": "回复 ",
+    "tr": "Yanıtla "
   },
   "Whisper ": {
-    "zh": "密语 "
+    "zh": "密语 ",
+    "tr": "Fısıltı "
   },
   "Channel ": {
-    "zh": "频道 "
+    "zh": "频道 ",
+    "tr": "Kanal "
   },
   "Account available": {
-    "zh": "账户可调用"
+    "zh": "账户可调用",
+    "tr": "Hesap kullanılabilir"
   },
   "Account unavailable": {
-    "zh": "账户不可调用"
+    "zh": "账户不可调用",
+    "tr": "Hesap kullanılamıyor"
   },
   "Balance retrieved": {
-    "zh": "余额已查询"
+    "zh": "余额已查询",
+    "tr": "Bakiye alındı"
   },
   "No balance details": {
-    "zh": "暂无余额明细"
+    "zh": "暂无余额明细",
+    "tr": "Bakiye ayrıntısı yok"
   },
   "Updated at ": {
-    "zh": "更新于 "
+    "zh": "更新于 ",
+    "tr": "Güncelleme saati: "
   },
   "Replay batch {0}: new {1}, already received {2}, incomplete {3}": {
     "zh": "补发批次 {0}：新增 {1}，已收到 {2}，未完整接收 {3}",
-    "format": true
+    "format": true,
+    "tr": "Tekrar partisi {0}: yeni {1}, zaten alınmış {2}, eksik {3}"
   },
   "Local OCR preview completed without an API request in {0} ms": {
     "zh": "本地 OCR 预览完成（未请求 API），耗时 {0} 毫秒",
-    "format": true
+    "format": true,
+    "tr": "API isteği olmadan yerel OCR önizlemesi {0} ms içinde tamamlandı"
   },
   "OCR-only recognition · {0} ms · new messages: {1} messages": {
     "zh": "纯 OCR 识别中 · {0} 毫秒 · 本次新增 {1} 条",
-    "format": true
+    "format": true,
+    "tr": "Yalnızca OCR tanıma · {0} ms · yeni mesajlar: {1} mesaj"
   },
   "Chat is restricted; OCR fallback recognition · {0} ms · new messages: {1} messages": {
     "zh": "聊天正文受限，OCR 备用识别中 · {0} 毫秒 · 本次新增 {1} 条",
-    "format": true
+    "format": true,
+    "tr": "Sohbet kısıtlı; OCR yedek tanıma · {0} ms · yeni mesajlar: {1} mesaj"
   },
   "The local Ollama request failed (HTTP {0}); check the model name and Ollama service": {
     "zh": "本地 Ollama 请求失败（HTTP {0}），请检查模型名称和 Ollama 服务",
-    "format": true
+    "format": true,
+    "tr": "Yerel Ollama isteği başarısız (HTTP {0}); model adını ve Ollama hizmetini kontrol edin"
   },
   "Model HTTP {0}": {
     "zh": "模型 HTTP {0}",
-    "format": true
+    "format": true,
+    "tr": "Model HTTP {0}"
   },
   "[Test]": {
-    "zh": "【测试】"
+    "zh": "【测试】",
+    "tr": "[Test]"
   },
   "[Resend]": {
-    "zh": "【补发】"
+    "zh": "【补发】",
+    "tr": "[Yeniden gönder]"
   },
   "Invalid embedded package": {
-    "zh": "内置资源包无效，请重新下载安装包"
+    "zh": "内置资源包无效，请重新下载安装包",
+    "tr": "Gömülü paket geçersiz"
   },
   "The embedded package directory cannot use links": {
-    "zh": "内置资源目录不能使用符号链接或目录联接"
+    "zh": "内置资源目录不能使用符号链接或目录联接",
+    "tr": "Gömülü paket klasörü bağlantı kullanamaz"
   },
   "Addon compatibility not confirmed. Run /bl version in-game while the game is visible.": {
-    "zh": "尚未确认插件兼容性。请保持游戏可见，并在游戏中执行 /bl version。"
+    "zh": "尚未确认插件兼容性。请保持游戏可见，并在游戏中执行 /bl version。",
+    "tr": "Eklenti uyumluluğu onaylanmadı. Oyun görünürken /bl version yazın."
   },
   "Addon version could not be confirmed. Run /bl version; update the addon if no version appears. Older chat formats remain available.": {
-    "zh": "无法确认插件版本。请执行 /bl version；若无版本信息请更新插件，旧聊天格式仍可使用。"
+    "zh": "无法确认插件版本。请执行 /bl version；若无版本信息请更新插件，旧聊天格式仍可使用。",
+    "tr": "Eklenti sürümü doğrulanamadı. /bl version yazın; sürüm görünmezse eklentiyi güncelleyin. Eski sohbet biçimleri kullanılabilir."
   },
   "Invalid or unsupported addon compatibility message. Update both components; pixel chat is paused.": {
-    "zh": "插件兼容信息无效或版本不受支持。请更新插件和接收端；像素聊天翻译已暂停。"
+    "zh": "插件兼容信息无效或版本不受支持。请更新插件和接收端；像素聊天翻译已暂停。",
+    "tr": "Eklenti uyumluluk mesajı geçersiz veya desteklenmiyor. İki bileşeni güncelleyin; piksel sohbeti duraklatıldı."
   },
   "Game-side version check failed; pixel chat is paused. Update both components or reset the manual confirmation.": {
-    "zh": "游戏端版本检查未通过，像素聊天翻译已暂停。请更新两端，或在插件设置中重置手动确认。"
+    "zh": "游戏端版本检查未通过，像素聊天翻译已暂停。请更新两端，或在插件设置中重置手动确认。",
+    "tr": "Oyun tarafı sürüm denetimi başarısız; piksel sohbeti duraklatıldı. İki bileşeni güncelleyin veya elle onayı sıfırlayın."
   },
   "Game-side version confirmation received for this desktop session.": {
-    "zh": "已收到插件对当前接收端会话的版本确认。"
+    "zh": "已收到插件对当前接收端会话的版本确认。",
+    "tr": "Bu masaüstü oturumu için oyun tarafı sürüm onayı alındı."
   },
   "Receive a compatible addon version first; run /bl version in-game.": {
-    "zh": "请先接收兼容插件的版本信息；在游戏中执行 /bl version。"
+    "zh": "请先接收兼容插件的版本信息；在游戏中执行 /bl version。",
+    "tr": "Önce uyumlu eklenti sürümünü alın; oyunda /bl version yazın."
   },
   "Could not copy the compatibility code; retry": {
-    "zh": "无法复制兼容码，请重试"
+    "zh": "无法复制兼容码，请重试",
+    "tr": "Uyumluluk kodu kopyalanamadı; yeniden deneyin"
   },
   "Compatibility command copied. Paste it into game chat to confirm the desktop version.": {
-    "zh": "兼容命令已复制。请粘贴到游戏聊天输入框，确认接收端版本。"
+    "zh": "兼容命令已复制。请粘贴到游戏聊天输入框，确认接收端版本。",
+    "tr": "Uyumluluk komutu kopyalandı. Masaüstü sürümünü onaylamak için oyun sohbetine yapıştırın."
   },
   "Addon bridge protocol is newer than this desktop supports. Update the desktop app; pixel chat is paused.": {
-    "zh": "插件通信协议比当前接收端更新。请升级接收端；像素聊天翻译已暂停。"
+    "zh": "插件通信协议比当前接收端更新。请升级接收端；像素聊天翻译已暂停。",
+    "tr": "Eklenti köprü protokolü masaüstünün desteklediğinden yeni. Masaüstü uygulamasını güncelleyin; piksel sohbeti duraklatıldı."
   },
   "Addon bridge protocol is too old for this desktop. Update the addon; pixel chat is paused.": {
-    "zh": "插件通信协议过旧。请更新插件；像素聊天翻译已暂停。"
+    "zh": "插件通信协议过旧。请更新插件；像素聊天翻译已暂停。",
+    "tr": "Eklenti köprü protokolü bu masaüstü için eski. Eklentiyi güncelleyin; piksel sohbeti duraklatıldı."
   },
   "Invalid compatibility version field": {
-    "zh": "兼容版本信息格式无效"
+    "zh": "兼容版本信息格式无效",
+    "tr": "Uyumluluk sürüm alanı geçersiz"
   },
   "Incompatible addon": {
-    "zh": "插件版本不兼容"
+    "zh": "插件版本不兼容",
+    "tr": "Uyumsuz eklenti"
   },
   "Compatible: desktop {0}, addon {1}.": {
     "zh": "兼容检查通过：接收端 {0}，插件 {1}。",
-    "format": true
+    "format": true,
+    "tr": "Uyumlu: masaüstü {0}, eklenti {1}.",
+    "version_arguments": true
   },
   "Addon {0} requires a newer desktop app (minimum {1}). Update the desktop app; pixel chat is paused.": {
     "zh": "插件 {0} 需要接收端 {1} 或更高版本。请更新接收端；像素聊天翻译已暂停。",
-    "format": true
+    "format": true,
+    "tr": "Eklenti {0} daha yeni masaüstü uygulaması gerektiriyor (en az {1}). Masaüstünü güncelleyin; piksel sohbeti duraklatıldı.",
+    "version_arguments": true
   },
   "Desktop app requires addon {0} or newer. Update the addon; pixel chat is paused.": {
     "zh": "接收端需要插件 {0} 或更高版本。请更新插件；像素聊天翻译已暂停。",
-    "format": true
+    "format": true,
+    "tr": "Masaüstü uygulaması en az {0} sürümünde eklenti gerektiriyor. Eklentiyi güncelleyin; piksel sohbeti duraklatıldı.",
+    "version_arguments": true
+  },
+  "Unsupported chat translation target language": {
+    "zh": "不支持的聊天翻译目标语言",
+    "tr": "Sohbet çeviri hedef dili desteklenmiyor"
+  },
+  "No local model for this source language into English": {
+    "zh": "没有此源语言到英语的本地模型",
+    "tr": "Bu kaynak dilden İngilizceye yerel model yok"
+  },
+  "No local model for the selected output language": {
+    "zh": "没有所选输出语言的本地模型",
+    "tr": "Seçilen çıkış dili için yerel model yok"
+  },
+  "Source and target languages are the same": {
+    "zh": "源语言和目标语言相同",
+    "tr": "Kaynak ve hedef dil aynı"
   }
 }

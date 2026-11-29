@@ -159,21 +159,37 @@ Json new_gemini_connection(std::string id) {
     p["model"] = "gemini-3.5-flash-lite";
     return p;
 }
-Json add_default_api_connections(Json profiles) {
+Json new_openai_connection(std::string id) {
+    auto p = new_connection(std::move(id));
+    p["name"] = "OpenAI";
+    p["base_url"] = "https://api.openai.com/v1";
+    p["model"] = "gpt-6.1-terra";
+    p["format"] = "openai_responses";
+    p["parameters"] = {{"store", false}, {"reasoning", {{"effort", "none"}}}};
+    return p;
+}
+Json add_default_api_connections(Json profiles, int previous_version) {
     size_t api_count = 0;
+    bool has_gemini = false, has_openai = false;
     for (const auto &p : profiles) {
         if (!p.at("format").get<std::string>().ends_with("_local")) ++api_count;
-        if (p.at("id") == "preset-gemini") return profiles;
+        if (p.at("id") == "preset-gemini") has_gemini = true;
+        if (p.at("id") == "preset-openai") has_openai = true;
         const auto address = lower_ascii(p.at("base_url").get<std::string>());
         constexpr std::string_view prefix = "https://";
         if (!address.starts_with(prefix)) continue;
         const auto end = address.find_first_of("/?#", prefix.size());
         const auto host = address.substr(prefix.size(), end == address.npos ? end : end - prefix.size());
         if (host == "generativelanguage.googleapis.com" || host == "generativelanguage.googleapis.com:443")
-            return profiles;
+            has_gemini = true;
+        if (host == "api.openai.com" || host == "api.openai.com:443") has_openai = true;
     }
-    if (api_count < 32 && profiles.size() < 35)
+    if (previous_version < 1 && !has_gemini && api_count < 32 && profiles.size() < 35) {
         profiles.push_back(new_gemini_connection("preset-gemini"));
+        ++api_count;
+    }
+    if (previous_version < 2 && !has_openai && api_count < 32 && profiles.size() < 35)
+        profiles.push_back(new_openai_connection("preset-openai"));
     return profiles;
 }
 bool valid_ollama_download_model(std::string_view model) {

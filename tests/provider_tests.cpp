@@ -298,7 +298,7 @@ int main(int argc, char **argv) {
                     !gemini_request.body.contains("thinking"),
                 "Gemini starter request URL, authentication, model or prompt differs");
         auto starters = add_default_api_connections(Json::array({normalized}));
-        require(starters.size() == 2 && starters[0] == normalized && starters[1]["key"] == "" &&
+        require(starters.size() == 3 && starters[0] == normalized && starters[1]["key"] == "" && starters[2]["key"] == "" &&
                     add_default_api_connections(starters) == starters,
                 "Default API seeding duplicates profiles or copies an existing key");
         auto custom_google = gemini;
@@ -306,10 +306,11 @@ int main(int argc, char **argv) {
         custom_google["format"] = "gemini";
         custom_google["base_url"] = "https://generativelanguage.googleapis.com:443/v1beta";
         custom_google["model"] = "custom-google-model";
-        require(add_default_api_connections(Json::array({custom_google})) == Json::array({custom_google}),
+        const auto google_seeded = add_default_api_connections(Json::array({custom_google}));
+        require(google_seeded.size() == 2 && google_seeded[0] == custom_google && google_seeded[1]["id"] == "preset-openai",
                 "Default seeding changed or duplicated an existing native Gemini connection");
         custom_google["base_url"] = "https://generativelanguage.googleapis.com.evil.invalid/v1beta";
-        require(add_default_api_connections(Json::array({custom_google})).size() == 2,
+        require(add_default_api_connections(Json::array({custom_google})).size() == 3,
                 "Gemini detection used an unsafe hostname prefix");
         auto full_list = Json::array();
         for (int i = 0; i < 32; ++i) full_list.push_back(new_connection("capacity-" + std::to_string(i)));
@@ -374,7 +375,7 @@ int main(int argc, char **argv) {
             platform::protect(std::span(reinterpret_cast<const uint8_t *>(old_key.data()), old_key.size())));
         Engine engine(directory);
         require(engine.settings()["active_connection"] == "default" &&
-                    engine.settings()["api_presets_version"] == 1 &&
+                    engine.settings()["api_presets_version"] == 2 &&
                     active_connection(engine.connections(), "preset-gemini")["has_key"] == false,
                 "Adding Gemini changed the active connection or exposed an inherited key");
         require(engine.settings()["skip_target_language_nicknames"] == true &&
@@ -397,6 +398,7 @@ int main(int argc, char **argv) {
         require(std::abs(background_opacity(fresh.settings()) - 0.30) < 0.0001,
                 "Loading a fresh profile overwrote the 70 percent background transparency");
         require(active_connection(fresh.connections(), "preset-gemini")["model"] == "gemini-3.5-flash-lite" &&
+                    active_connection(fresh.connections(), "preset-openai")["model"] == "gpt-6.1-terra" &&
                     !std::filesystem::exists(preset_directory / "settings.json"),
                 "A fresh Gemini starter is missing or startup wrote settings without saving");
 #ifdef _WIN32
@@ -422,6 +424,30 @@ int main(int argc, char **argv) {
         upgraded.configure(upgraded.settings());
         require(Engine(preset_directory).connections() == upgraded.connections(),
                 "Saving an added preset reused the old encrypted connection list");
+        auto version_one_dir = directory / "openai-upgrade";
+        Engine version_two(version_one_dir);
+        auto without_presets = version_two.connections();
+        without_presets.erase(std::remove_if(without_presets.begin(), without_presets.end(), [](const auto &c) {
+            return c.at("id") == "preset-openai" || c.at("id") == "preset-gemini";
+        }), without_presets.end());
+        version_two.configure(version_two.settings(), std::nullopt, without_presets);
+        auto version_one = read_json(version_one_dir / "settings.json");
+        version_one["api_presets_version"] = 1;
+        write_json(version_one_dir / "settings.json", version_one);
+        Engine openai_upgraded(version_one_dir);
+        const auto upgraded_profiles = openai_upgraded.connections();
+        require(active_connection(upgraded_profiles, "preset-openai")["has_key"] == false &&
+                    std::none_of(upgraded_profiles.begin(), upgraded_profiles.end(), [](const auto &c) {
+                        return c.at("id") == "preset-gemini";
+                    }) && openai_upgraded.settings()["active_connection"] == version_two.settings()["active_connection"],
+                "OpenAI migration changed selection, copied a key or resurrected Gemini");
+        auto without_openai = openai_upgraded.connections();
+        without_openai.erase(std::remove_if(without_openai.begin(), without_openai.end(), [](const auto &c) {
+            return c.at("id") == "preset-openai";
+        }), without_openai.end());
+        openai_upgraded.configure(openai_upgraded.settings(), std::nullopt, without_openai);
+        require(Engine(version_one_dir).connections() == openai_upgraded.connections(),
+                "Deleted OpenAI starter reappeared after saving and restarting");
         auto profiles = engine.connections();
         auto second = profile();
         second["full_url"] = true;

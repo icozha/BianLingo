@@ -219,15 +219,15 @@ Engine::Engine(std::filesystem::path directory)
     }
     // Seed once without changing the selected connection or writing during load.
     // Saving the version also preserves an explicit deletion across restarts.
-    if (settings_.at("api_presets_version") == 0) {
-        auto seeded = add_default_api_connections(connections_);
+    if (settings_.at("api_presets_version") == 0 || settings_.at("api_presets_version") == 1) {
+        auto seeded = add_default_api_connections(connections_, settings_.at("api_presets_version").get<int>());
         if (seeded != connections_) {
             connections_ = std::move(seeded);
             // The stored ciphertext describes the pre-seed list. An explicit
             // save must seal the new list rather than reuse that serialization.
             settings_["connection_store"] = "";
         }
-        settings_["api_presets_version"] = 1;
+        settings_["api_presets_version"] = 2;
     }
 #ifdef _WIN32
     if (!settings_backup_required_ && !std::filesystem::exists(settings_path) &&
